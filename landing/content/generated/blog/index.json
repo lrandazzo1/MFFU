@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-11-29T21:56:25.418Z",
-  "count": 53,
+  "generatedAt": "2026-12-01T05:05:37.060Z",
+  "count": 54,
   "posts": [
+    {
+      "title": "Tuesday Morning Final Recap: Week 12 Winners & Losers",
+      "slug": "2026-12-01-tuesday-morning-final-recap-week-12-winners-losers",
+      "publishDate": "2026-12-01",
+      "category": "Recap",
+      "excerpt": "Week 12 is final. Every result, the widest margins, the highest scoring games, and the first names worth a claim before the midweek deadline.",
+      "author": "FSN Desk",
+      "entityCount": 5,
+      "tracked_players": [
+        {
+          "name": "Shedeur Sanders",
+          "position": "QB",
+          "sleeperPlayerId": "12524"
+        },
+        {
+          "name": "Sam Roush",
+          "position": "TE",
+          "sleeperPlayerId": "13322"
+        },
+        {
+          "name": "Malachi Fields",
+          "position": "WR",
+          "sleeperPlayerId": "13285"
+        },
+        {
+          "name": "Joe Milton",
+          "position": "QB",
+          "sleeperPlayerId": "11557"
+        },
+        {
+          "name": "Jerry Jeudy",
+          "position": "WR",
+          "sleeperPlayerId": "6783"
+        }
+      ]
+    },
     {
       "title": "Sunday Gameday Preview: Week 12 Final Lineup Decisions",
       "slug": "2026-11-29-sunday-gameday-preview-week-12-final-lineup-decisions",
