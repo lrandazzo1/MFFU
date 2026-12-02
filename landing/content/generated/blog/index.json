@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-01T05:05:37.060Z",
-  "count": 54,
+  "generatedAt": "2026-12-02T11:33:27.288Z",
+  "count": 55,
   "posts": [
+    {
+      "title": "Week 13 trending adds: where the waiver money is going",
+      "slug": "2026-12-02-week-13-trending-adds-where-the-waiver-money-is-going",
+      "publishDate": "2026-12-02",
+      "category": "Waiver Wire",
+      "excerpt": "Sleeper's platform-wide add counts for week 13. Sam Roush, Spencer Rattler and Malachi Fields are the most claimed players of the last 24 hours, and the gap between the top of the board and the bottom is the part worth acting on.",
+      "author": "FSN Desk",
+      "entityCount": 5,
+      "tracked_players": [
+        {
+          "name": "Sam Roush",
+          "position": "TE",
+          "sleeperPlayerId": "13322"
+        },
+        {
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "sleeperPlayerId": "11562"
+        },
+        {
+          "name": "Malachi Fields",
+          "position": "WR",
+          "sleeperPlayerId": "13285"
+        },
+        {
+          "name": "Shedeur Sanders",
+          "position": "QB",
+          "sleeperPlayerId": "12524"
+        },
+        {
+          "name": "Joe Milton",
+          "position": "QB",
+          "sleeperPlayerId": "11557"
+        }
+      ]
+    },
     {
       "title": "Tuesday Morning Final Recap: Week 12 Winners & Losers",
       "slug": "2026-12-01-tuesday-morning-final-recap-week-12-winners-losers",
