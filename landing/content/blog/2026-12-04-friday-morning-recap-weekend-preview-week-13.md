@@ -10,6 +10,9 @@ entities:
   - name: Sean Tucker
     position: RB
     sleeperPlayerId: "9506"
+  - name: Devin Singletary
+    position: RB
+    sleeperPlayerId: "6130"
   - name: Sam Roush
     position: TE
     sleeperPlayerId: "13322"
@@ -19,9 +22,6 @@ entities:
   - name: Malachi Fields
     position: WR
     sleeperPlayerId: "13285"
-  - name: Detroit Lions
-    position: DEF
-    sleeperPlayerId: "DET"
 ---
 
 ## Thursday Night Recap
@@ -38,7 +38,7 @@ The scoreboard's own statistical leaders out of it:
 
 Board players who were in that game, and are therefore out of the weekend preview below:
 
-**Brandon McManus** finished with 1/2 on field goals and 1/1 on extra points. The 205,866 managers who claimed **Justin Tucker** this week got 3/4 on field goals and 0/0 on extra points out of it. Listed first for LAR and playing like it: **Konata Mumpfield** put up 3 catches for 33 yards.
+**Brandon McManus** finished with 1/2 on field goals and 1/1 on extra points. 3/4 on field goals and 0/0 on extra points for **Justin Tucker** in a game decided by 7.
 
 ## The weekend ahead
 
@@ -76,30 +76,30 @@ These are Sleeper's platform-wide add counts for week 13 of the 2026 season: how
 
 **SF at NYG**, Sunday 1:00 PM ET.
 
-Nobody is claiming **Malachi Fields** for the role he has today. He is the NYG contingency at WR, and 190,690 managers would rather own that before the news than after.
+**Devin Singletary** is the name the whole platform is already on: 485,091 adds in a day stops being a tip and starts being an auction, and SF is the game everyone paid for. Nobody is claiming **Malachi Fields** for the role he has today. He is the NYG contingency at WR, and 171,170 managers would rather own that before the news than after.
 
 **DET at ATL**, Sunday 1:00 PM ET.
 
-First NFL season for **Detroit Lions**, and ATL is the assignment that settles whether 170,946 adds were early or just loud.
+First NFL season for **Detroit Lions**, and ATL is the assignment that settles whether 139,671 adds were early or just loud. Sleeper lists **Kyle Pitts Sr.** first on the ATL depth chart at TE, which is the entire case, and 125,594 managers have already acted on it.
 
 **JAX at CHI**, Sunday 1:00 PM ET.
 
-Sleeper lists **Sam Roush** first on the CHI depth chart at TE, which is the entire case, and 324,835 managers have already acted on it.
+Sleeper lists **Sam Roush** first on the CHI depth chart at TE, which is the entire case, and 242,375 managers have already acted on it.
 
 **LAC at TB**, Sunday 1:00 PM ET.
 
-**Sean Tucker** is the name the whole platform is already on: 835,560 adds in a day stops being a tip and starts being an auction, and LAC is the game everyone paid for. Further down, **Tampa Bay Buccaneers** is the quiet one at 153,800 adds against 835,560 at the top of this board. Same information, a fraction of the price.
+**Sean Tucker** is still listed second for TB, so 660,186 adds are a bet on that changing against LAC rather than a reaction to it having changed.
 
 **WSH at TEN**, Sunday 1:00 PM ET.
 
-Second season for **Chimere Dike**, first week the wire has cared: 166,860 adds, with WSH next.
+**Treylon Burks** goes into TEN carrying a questionable designation, which makes claiming him and starting him two different decisions this week.
 
 **DAL at SEA**, Monday 8:15 PM ET.
 
-Sleeper lists **AJ Barner** first on the SEA depth chart at TE, which is the entire case, and 242,298 managers have already acted on it.
+Sleeper lists **AJ Barner** first on the SEA depth chart at TE, which is the entire case, and 209,430 managers have already acted on it.
 
 ## Designations carried into the weekend
 
-Sleeper carries a designation on **Chimere Dike** (questionable, TEN). A designation is not a ruling, which is why it is worth the check rather than the assumption.
+Sleeper carries a designation on **Treylon Burks** (questionable, WAS). A designation is not a ruling, which is why it is worth the check rather than the assumption.
 
 *Sources: Sleeper public API for add counts over the last 24 hours, and the public NFL scoreboard for kickoff times, game states, final scores and box scores.*

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:25:48.028Z",
+  "generatedAt": "2026-12-04T21:40:26.374Z",
   "count": 56,
   "posts": [
     {
@@ -17,6 +17,11 @@
           "sleeperPlayerId": "9506"
         },
         {
+          "name": "Devin Singletary",
+          "position": "RB",
+          "sleeperPlayerId": "6130"
+        },
+        {
           "name": "Sam Roush",
           "position": "TE",
           "sleeperPlayerId": "13322"
@@ -30,11 +35,6 @@
           "name": "Malachi Fields",
           "position": "WR",
           "sleeperPlayerId": "13285"
-        },
-        {
-          "name": "Detroit Lions",
-          "position": "DEF",
-          "sleeperPlayerId": "DET"
         }
       ]
     },
