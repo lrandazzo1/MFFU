@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-02T11:33:27.288Z",
-  "count": 55,
+  "generatedAt": "2026-12-04T10:25:48.028Z",
+  "count": 56,
   "posts": [
+    {
+      "title": "Friday Morning Recap & Weekend Preview: Week 13",
+      "slug": "2026-12-04-friday-morning-recap-weekend-preview-week-13",
+      "publishDate": "2026-12-04",
+      "category": "Analysis",
+      "excerpt": "Thursday night is final and the weekend is not. The Thursday result, the games still to come, and the add counts that moved in the twenty four hours between them.",
+      "author": "FSN Desk",
+      "entityCount": 5,
+      "tracked_players": [
+        {
+          "name": "Sean Tucker",
+          "position": "RB",
+          "sleeperPlayerId": "9506"
+        },
+        {
+          "name": "Sam Roush",
+          "position": "TE",
+          "sleeperPlayerId": "13322"
+        },
+        {
+          "name": "AJ Barner",
+          "position": "TE",
+          "sleeperPlayerId": "11603"
+        },
+        {
+          "name": "Malachi Fields",
+          "position": "WR",
+          "sleeperPlayerId": "13285"
+        },
+        {
+          "name": "Detroit Lions",
+          "position": "DEF",
+          "sleeperPlayerId": "DET"
+        }
+      ]
+    },
     {
       "title": "Week 13 trending adds: where the waiver money is going",
       "slug": "2026-12-02-week-13-trending-adds-where-the-waiver-money-is-going",
