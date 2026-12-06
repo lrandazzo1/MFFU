@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-04T21:40:26.374Z",
-  "count": 56,
+  "generatedAt": "2026-12-06T22:04:38.499Z",
+  "count": 57,
   "posts": [
+    {
+      "title": "Sunday Gameday Preview: Week 13 Final Lineup Decisions",
+      "slug": "2026-12-06-sunday-gameday-preview-week-13-final-lineup-decisions",
+      "publishDate": "2026-12-06",
+      "category": "Matchup Preview",
+      "excerpt": "Final lineup decisions for week 13, taken only against the games that have not kicked off: who is still to play, which designations are open, and where the platform is putting its claims.",
+      "author": "FSN Desk",
+      "entityCount": 5,
+      "tracked_players": [
+        {
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "sleeperPlayerId": "11435"
+        },
+        {
+          "name": "Cooper Kupp",
+          "position": "WR",
+          "sleeperPlayerId": "4039"
+        },
+        {
+          "name": "AJ Barner",
+          "position": "TE",
+          "sleeperPlayerId": "11603"
+        },
+        {
+          "name": "Devin Singletary",
+          "position": "RB",
+          "sleeperPlayerId": "6130"
+        },
+        {
+          "name": "Sione Vaki",
+          "position": "RB",
+          "sleeperPlayerId": "11729"
+        }
+      ]
+    },
     {
       "title": "Friday Morning Recap & Weekend Preview: Week 13",
       "slug": "2026-12-04-friday-morning-recap-weekend-preview-week-13",
