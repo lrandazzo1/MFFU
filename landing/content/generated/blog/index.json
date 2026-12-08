@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-08T03:48:11.027Z",
-  "count": 58,
+  "generatedAt": "2026-12-08T23:53:44.814Z",
+  "count": 59,
   "posts": [
+    {
+      "title": "Tuesday Morning Final Recap: Week 13 Winners & Losers",
+      "slug": "2026-12-08-tuesday-morning-final-recap-week-13-winners-losers",
+      "publishDate": "2026-12-08",
+      "category": "Recap",
+      "excerpt": "Week 13 is final. Every result, the widest margins, the highest scoring games, and the first names worth a claim before the midweek deadline.",
+      "author": "FSN Desk",
+      "entityCount": 5,
+      "tracked_players": [
+        {
+          "name": "Pat Bryant",
+          "position": "WR",
+          "sleeperPlayerId": "12492"
+        },
+        {
+          "name": "Sione Vaki",
+          "position": "RB",
+          "sleeperPlayerId": "11729"
+        },
+        {
+          "name": "Cleveland Browns",
+          "position": "DEF",
+          "sleeperPlayerId": "CLE"
+        },
+        {
+          "name": "Shedeur Sanders",
+          "position": "QB",
+          "sleeperPlayerId": "12524"
+        },
+        {
+          "name": "Matt Gay",
+          "position": "K",
+          "sleeperPlayerId": "6083"
+        }
+      ]
+    },
     {
       "title": "Monday Night Preview: What's at Stake & Sunday Recap",
       "slug": "2026-12-07-monday-night-preview-what-s-at-stake-sunday-recap",
