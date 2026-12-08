@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-06T22:04:38.499Z",
-  "count": 57,
+  "generatedAt": "2026-12-08T03:48:11.027Z",
+  "count": 58,
   "posts": [
+    {
+      "title": "Monday Night Preview: What's at Stake & Sunday Recap",
+      "slug": "2026-12-07-monday-night-preview-what-s-at-stake-sunday-recap",
+      "publishDate": "2026-12-07",
+      "category": "Analysis",
+      "excerpt": "Sunday is in the book and Monday night is not. The week 13 finals, the blowouts, the scoring leaders, and the players who are still on the board tonight.",
+      "author": "FSN Desk",
+      "entityCount": 5,
+      "tracked_players": [
+        {
+          "name": "Pat Bryant",
+          "position": "WR",
+          "sleeperPlayerId": "12492"
+        },
+        {
+          "name": "Sione Vaki",
+          "position": "RB",
+          "sleeperPlayerId": "11729"
+        },
+        {
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "sleeperPlayerId": "11435"
+        },
+        {
+          "name": "Shedeur Sanders",
+          "position": "QB",
+          "sleeperPlayerId": "12524"
+        },
+        {
+          "name": "Cleveland Browns",
+          "position": "DEF",
+          "sleeperPlayerId": "CLE"
+        }
+      ]
+    },
     {
       "title": "Sunday Gameday Preview: Week 13 Final Lineup Decisions",
       "slug": "2026-12-06-sunday-gameday-preview-week-13-final-lineup-decisions",
