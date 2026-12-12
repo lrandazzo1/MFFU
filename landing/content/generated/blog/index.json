@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-11T10:38:00.703Z",
-  "count": 60,
+  "generatedAt": "2026-12-12T06:47:10.026Z",
+  "count": 61,
   "posts": [
+    {
+      "title": "Week 14 trending adds: where the waiver money is going",
+      "slug": "2026-12-12-week-14-trending-adds-where-the-waiver-money-is-going",
+      "publishDate": "2026-12-12",
+      "category": "Waiver Wire",
+      "excerpt": "Sleeper's platform-wide add counts for week 14. Raheim Sanders, Dylan Sampson and Sione Vaki are the most claimed players of the last 24 hours, and the gap between the top of the board and the bottom is the part worth acting on.",
+      "author": "FSN Desk",
+      "entityCount": 5,
+      "tracked_players": [
+        {
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "sleeperPlayerId": "12472"
+        },
+        {
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "sleeperPlayerId": "12469"
+        },
+        {
+          "name": "Sione Vaki",
+          "position": "RB",
+          "sleeperPlayerId": "11729"
+        },
+        {
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "sleeperPlayerId": "8205"
+        },
+        {
+          "name": "Brenton Strange",
+          "position": "TE",
+          "sleeperPlayerId": "9480"
+        }
+      ]
+    },
     {
       "title": "Friday Morning Recap & Weekend Preview: Week 14",
       "slug": "2026-12-11-friday-morning-recap-weekend-preview-week-14",
