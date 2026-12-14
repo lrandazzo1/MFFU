@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 14 seeding paths</title>
+<meta name="claude:search" content="A flowchart of how a 12-team fantasy football league's playoff seeding can finish after the last Monday night game of the regular season. Each branch asks one yes-or-no question about tonight's scoring and ends in a full one-to-six seed list with first-round matchups and a rough chance. Includes the players to watch and the points-for tiebreak bars.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0c120f);--ink:light-dark(#111614,#eef3ef);--mute:light-dark(#5b6560,#9aa8a0);
+  --turf:light-dark(#0f5132,#123d29);--turf-ink:#f2fbf5;--line:light-dark(#d9e0dc,#26332c);
+  --card:light-dark(#f4f7f5,#141d18);--hot:#ff4a1c;--hot-soft:light-dark(#ffe6dd,#3a1a10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Instrument Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Sofia Sans Condensed','Arial Narrow',sans-serif;font-weight:800;line-height:1.05;margin:0}
+.band{padding-block:clamp(26px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--turf);color:var(--turf-ink)}
+header h1{font-size:clamp(32px,5.4vw,52px);max-width:20ch}
+header p{max-width:62ch;margin:12px 0 0;opacity:.9}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+.fig{border-top:2px solid rgba(255,255,255,.35);padding-top:8px}
+.fig b{display:block;font:800 clamp(30px,4vw,44px)/1 'Sofia Sans Condensed',sans-serif}
+.fig span{font-size:14px;opacity:.85}
+.fig.me b{color:#ffb39c}
+
+/* ---- flowchart ---- */
+.start{max-width:560px;margin:0 auto;text-align:center;border:2px solid var(--ink);border-radius:14px;padding:14px 16px;background:var(--bg)}
+.start h2{font-size:24px}
+.start p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.stem{width:2px;height:26px;background:var(--ink);margin:0 auto}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;position:relative;padding-top:26px}
+.split::before{content:"";position:absolute;top:0;left:25%;right:25%;height:2px;background:var(--ink)}
+.col{position:relative;display:flex;flex-direction:column;align-items:stretch}
+.col::before{content:"";position:absolute;top:-26px;left:50%;width:2px;height:26px;background:var(--ink)}
+.edge{align-self:center;font-weight:700;font-size:14px;background:var(--ink);color:var(--bg);border-radius:999px;padding:3px 12px;margin-bottom:10px}
+.q{border:2px dashed var(--ink);border-radius:12px;padding:10px 14px;text-align:center;background:var(--bg)}
+.q h3{font-size:20px}
+.q p{margin:4px 0 0;font-size:14px;color:var(--mute)}
+.opts{display:flex;flex-direction:column;gap:12px;margin-top:12px;padding-left:14px;border-left:2px solid var(--ink)}
+.opt > .tag{display:inline-block;font-weight:700;font-size:14px;margin:0 0 6px;padding:2px 10px;border-radius:999px;border:1.5px solid var(--ink)}
+.leaf{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.leaf.main{border:2px solid var(--hot)}
+.leaf h3{font-size:22px;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.leaf h3 em{font-style:normal;font-size:28px;color:var(--hot)}
+.seeds{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:2px}
+.seeds li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:8px;align-items:center;font-size:15px;padding:3px 6px;border-radius:6px}
+.seeds li i{font-style:normal;font-weight:800;font-family:'Sofia Sans Condensed',sans-serif;font-size:18px;text-align:center}
+.seeds li small{color:var(--mute);font-size:13px}
+.seeds li.me{background:var(--hot-soft);font-weight:700}
+.seeds li.bye i{color:var(--turf)}
+:root[data-theme=dark] .seeds li.bye i{color:#7fd6a5}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .seeds li.bye i{color:#7fd6a5}}
+.r1{margin:8px 0 0;font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:8px}
+.r1 b{color:var(--ink)}
+@media(max-width:760px){
+  .split{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:0}
+  .split::before,.col::before{display:none}
+  .edge{align-self:flex-start}
+}
+
+/* ---- lower sections ---- */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+h2.sec{font-size:clamp(26px,3.4vw,36px);margin-bottom:14px}
+.watch{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.watch li{border-left:4px solid var(--turf);padding:6px 0 6px 12px}
+:root[data-theme=dark] .watch li{border-color:#7fd6a5}
+.watch b{display:block}
+.watch span{color:var(--mute);font-size:15px}
+.bars{display:grid;gap:8px}
+.bars h3{font-size:18px;margin-top:10px}
+.bar{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-size:15px}
+.bar .t{height:14px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--turf)}
+:root[data-theme=dark] .bar .t i{background:#3f9a6c}
+.bar.me .t i{background:var(--hot)}
+.bar.me{font-weight:700}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.locked{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.locked li{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.fine{color:var(--mute);font-size:14px;max-width:80ch}
+.fine p{margin:8px 0 0}
+</style>
+</head>
+<body>
+
+<header class="band">
+  <div class="wrap">
+    <h1>The playoff field is set. Monday night only sorts the seeds.</h1>
+    <p>Five of the six Week 14 games are decided or 99% locked, and nobody's playoff spot is still in play. Everything left hangs on Steelers at Jaguars: it settles Liam Ryan vs Chuck E Cheese, and it settles the points-for tiebreak among the 9-5 teams.</p>
+    <div class="figs">
+      <div class="fig me"><b>~93%</b><span>The Jamokez land the #3 seed</span></div>
+      <div class="fig"><b>~5%</b><span>The Jamokez steal Rak's bye</span></div>
+      <div class="fig"><b>87%</b><span>Liam Ryan holds off Chuck E Cheese (ESPN)</span></div>
+      <div class="fig"><b>6 of 12</b><span>Teams in, all already clinched</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="band" aria-label="Seeding flowchart">
+  <div class="wrap">
+    <div class="start">
+      <h2>Steelers at Jaguars, Monday 7:15 PM</h2>
+      <p>Ameer Abdullah (Chuck) · Trevor Lawrence &amp; Jaylen Warren (Jamokez) · Cam Little (Rak)</p>
+    </div>
+    <div class="stem"></div>
+    <div class="q" style="max-width:560px;margin:0 auto">
+      <h3>Does Ameer Abdullah score 3.9+?</h3>
+      <p>Chuck E Cheese trails Liam Ryan 102.9 to 99.1 with only Abdullah left.</p>
+    </div>
+
+    <div class="split">
+      <!-- ============ LIAM WINS ============ -->
+      <div class="col">
+        <span class="edge">No · Liam Ryan wins · 87%</span>
+        <div class="q">
+          <h3>Lawrence + Warren beat Cam Little by 41+?</h3>
+          <p>The Jamokez and Rak both finish 9-5. Rak is about 41 points ahead on points for.</p>
+        </div>
+        <div class="opts">
+          <div class="opt">
+            <span class="tag">No · the likely case</span>
+            <div class="leaf main">
+              <h3>Most likely finish <em>~83%</em></h3>
+              <ol class="seeds">
+                <li class="bye"><i>1</i>2022 MVP Season<small>9-5 · bye</small></li>
+                <li class="bye"><i>2</i>Rak<small>9-5 · bye</small></li>
+                <li class="me"><i>3</i>The Jamokez<small>9-5</small></li>
+                <li><i>4</i>EVIL DANIEL<small>8-6</small></li>
+                <li><i>5</i>SHOW ME NUTS<small>8-6</small></li>
+                <li><i>6</i>Chuck E Cheese<small>8-6</small></li>
+              </ol>
+              <p class="r1">Round 1: <b>Jamokez vs Chuck E Cheese</b> · <b>EVIL DANIEL vs SHOW ME NUTS</b></p>
+            </div>
+          </div>
+          <div class="opt">
+            <span class="tag">Yes · Jamokez take the bye</span>
+            <div class="leaf">
+              <h3>Jamokez jump Rak <em>~4%</em></h3>
+              <ol class="seeds">
+                <li class="bye"><i>1</i>2022 MVP Season<small>9-5 · bye</small></li>
+                <li class="bye me"><i>2</i>The Jamokez<small>9-5 · bye</small></li>
+                <li><i>3</i>Rak<small>9-5</small></li>
+                <li><i>4</i>EVIL DANIEL<small>8-6</small></li>
+                <li><i>5</i>SHOW ME NUTS<small>8-6</small></li>
+                <li><i>6</i>Chuck E Cheese<small>8-6</small></li>
+              </ol>
+              <p class="r1">Round 1: <b>Rak vs Chuck E Cheese</b> · <b>EVIL DANIEL vs SHOW ME NUTS</b></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============ CHUCK WINS ============ -->
+      <div class="col">
+        <span class="edge">Yes · Chuck E Cheese wins · 13%</span>
+        <div class="q">
+          <h3>Lawrence + Warren beat Cam Little by 41+?</h3>
+          <p>Now three teams finish 9-5 behind 2022 MVP Season: Rak, The Jamokez, Chuck.</p>
+        </div>
+        <div class="opts">
+          <div class="opt">
+            <span class="tag">No</span>
+            <div class="q">
+              <h3>Lawrence + Warren beat Abdullah by 13.4+?</h3>
+              <p>That decides The Jamokez vs Chuck for #3 on points for.</p>
+            </div>
+            <div class="opts">
+              <div class="opt">
+                <span class="tag">Yes · likely</span>
+                <div class="leaf">
+                  <h3>Chuck climbs to #4 <em>~10%</em></h3>
+                  <ol class="seeds">
+                    <li class="bye"><i>1</i>2022 MVP Season<small>9-5 · bye</small></li>
+                    <li class="bye"><i>2</i>Rak<small>9-5 · bye</small></li>
+                    <li class="me"><i>3</i>The Jamokez<small>9-5</small></li>
+                    <li><i>4</i>Chuck E Cheese<small>9-5</small></li>
+                    <li><i>5</i>EVIL DANIEL<small>8-6</small></li>
+                    <li><i>6</i>SHOW ME NUTS<small>8-6</small></li>
+                  </ol>
+                  <p class="r1">Round 1: <b>Jamokez vs SHOW ME NUTS</b> · <b>Chuck E Cheese vs EVIL DANIEL</b></p>
+                </div>
+              </div>
+              <div class="opt">
+                <span class="tag">No</span>
+                <div class="leaf">
+                  <h3>Chuck takes #3 <em>~2%</em></h3>
+                  <ol class="seeds">
+                    <li class="bye"><i>1</i>2022 MVP Season<small>9-5 · bye</small></li>
+                    <li class="bye"><i>2</i>Rak<small>9-5 · bye</small></li>
+                    <li><i>3</i>Chuck E Cheese<small>9-5</small></li>
+                    <li class="me"><i>4</i>The Jamokez<small>9-5</small></li>
+                    <li><i>5</i>EVIL DANIEL<small>8-6</small></li>
+                    <li><i>6</i>SHOW ME NUTS<small>8-6</small></li>
+                  </ol>
+                  <p class="r1">Round 1: <b>Chuck E Cheese vs SHOW ME NUTS</b> · <b>Jamokez vs EVIL DANIEL</b></p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="opt">
+            <span class="tag">Yes</span>
+            <div class="leaf">
+              <h3>Jamokez bye, Chuck #4 <em>&lt;1%</em></h3>
+              <ol class="seeds">
+                <li class="bye"><i>1</i>2022 MVP Season<small>9-5 · bye</small></li>
+                <li class="bye me"><i>2</i>The Jamokez<small>9-5 · bye</small></li>
+                <li><i>3</i>Rak<small>9-5</small></li>
+                <li><i>4</i>Chuck E Cheese<small>9-5</small></li>
+                <li><i>5</i>EVIL DANIEL<small>8-6</small></li>
+                <li><i>6</i>SHOW ME NUTS<small>8-6</small></li>
+              </ol>
+              <p class="r1">Round 1: <b>Rak vs SHOW ME NUTS</b> · <b>Chuck E Cheese vs EVIL DANIEL</b></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="border-top:1px solid var(--line)">
+  <div class="wrap two">
+    <div>
+      <h2 class="sec">What to watch tonight</h2>
+      <ul class="watch">
+        <li><b>Ameer Abdullah, 3.9 points</b><span>That's the line between Chuck E Cheese at 8-6 (#6) and 9-5 (#3 or #4). Liam Ryan is already done at 102.9.</span></li>
+        <li><b>Lawrence + Warren vs Cam Little, a 41-point gap</b><span>The Jamokez' only path to the #2 seed and a bye. They're projected for about 29 against Little's 9.5, so it takes a monster night.</span></li>
+        <li><b>Lawrence + Warren vs Abdullah + 13.4</b><span>Only matters if Chuck wins: it decides who gets #3 and plays the #6 seed.</span></li>
+        <li><b>Boswell, Freiermuth, Jakobi Meyers, both defenses</b><span>Nothing for seeding unless something absurd happens; see the long shots below.</span></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="sec">Why the order: points for</h2>
+      <div class="bars">
+        <h3>9-5 teams, projected final PF</h3>
+        <div class="bar"><span>2022 MVP Season</span><span class="t"><i style="width:100%"></i></span><span>1,832</span></div>
+        <div class="bar"><span>Rak</span><span class="t"><i style="width:91%"></i></span><span>1,669</span></div>
+        <div class="bar me"><span>The Jamokez</span><span class="t"><i style="width:90%"></i></span><span>1,647</span></div>
+        <div class="bar"><span>Chuck (if he wins)</span><span class="t"><i style="width:89%"></i></span><span>~1,637</span></div>
+        <h3>8-6 teams</h3>
+        <div class="bar"><span>EVIL DANIEL</span><span class="t"><i style="width:100%"></i></span><span>1,831</span></div>
+        <div class="bar"><span>SHOW ME NUTS</span><span class="t"><i style="width:98%"></i></span><span>1,795</span></div>
+        <div class="bar"><span>Chuck (if he loses)</span><span class="t"><i style="width:89%"></i></span><span>~1,633</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <h2 class="sec">Already settled</h2>
+    <ul class="locked">
+      <li>Max's Squad 138.8 over SHOW ME NUTS (final)</li>
+      <li>Mikey No Likey 196.7 over I understand it now</li>
+      <li>EVIL DANIEL 122.4 over YESSSSSS (99%)</li>
+      <li>2022 MVP Season 120.1 over Snits Steelers (99%)</li>
+      <li>The Jamokez 97.9 over Rak (99%)</li>
+      <li>Out: Liam Ryan, Snits Steelers, I understand it now, YESSSSSS, Mikey No Likey, Max's Squad</li>
+    </ul>
+    <div class="fine">
+      <p><b>Long shots under 1%, not drawn.</b> If Rak's Cam Little outscores Lawrence + Warren by 25.5+, Rak goes 10-4 and takes #1, 2022 MVP Season drops to #2, and the Jamokez fall to 8-6 and the #6 seed. If the Steelers D/ST beats Boswell by 17.4+, Snits Steelers upset 2022 MVP Season; then Rak takes #1 and the Jamokez #2.</p>
+      <p><b>How this was worked out.</b> Records, scores and projections come from the ESPN screenshots taken during Monday's slate. Seeds go by record, then points for; that's the order ESPN's standings already show for every tied group. Win chances are ESPN's own where the game is in doubt; the points-for splits (the ~5% bye, the ~80/20 for #3) are my rough estimates from ESPN's projections. The 41-point gap assumes the standings' PF column doesn't yet count Week 14. If it does, Rak's lead is about 66 and the bye path is essentially gone. Two things are assumed: Week 14 is the last regular-season week, and the playoff format is six teams with two byes.</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
