@@ -3585,6 +3585,81 @@ body.fsn-dd-lock{ overflow:hidden; }
 }
 .mx-badge.is-standard{ border-color:var(--line); background:rgba(255,255,255,.025); color:var(--dim); }
 
+/* ---- Outcome Tree (Matchups screen) ---- */
+.ot-card{ padding:14px; margin-bottom:2px; }
+.ot-head{ display:flex; align-items:flex-start; justify-content:space-between; gap:10px; }
+.ot-title{ font-family:'Anton',Impact,sans-serif; letter-spacing:.01em; font-size:19px; line-height:1.1; margin-top:5px; color:#fff; }
+.ot-sub{ font-size:11px; color:var(--dim); margin-top:4px; font-variant-numeric:tabular-nums; }
+.ot-refresh{ flex:none; font-size:11px; font-weight:700; letter-spacing:.06em; padding:6px 10px; border-radius:999px;
+  border:1px solid rgba(0,224,255,.45); color:var(--cyan); background:rgba(0,224,255,.08); }
+.ot-refresh[disabled]{ opacity:.55; }
+.ot-chips{ display:flex; gap:6px; overflow-x:auto; padding:12px 0 4px; scrollbar-width:none; }
+.ot-chips::-webkit-scrollbar{ display:none; }
+.ot-chip{ flex:none; display:inline-flex; align-items:center; gap:5px; font-size:11.5px; font-weight:700; padding:5px 9px 5px 5px;
+  border-radius:999px; border:1px solid var(--line-2); color:var(--off); background:rgba(255,255,255,.03); }
+.ot-chip[data-active="true"]{ border-color:var(--gold); color:#fff; background:rgba(255,196,0,.12); }
+.ot-chip-seed{ display:inline-flex; align-items:center; justify-content:center; min-width:18px; height:18px; padding:0 4px; border-radius:999px;
+  font-size:10px; font-weight:800; background:rgba(255,255,255,.08); color:var(--off); font-variant-numeric:tabular-nums; margin-right:6px; }
+.ot-chip .ot-chip-seed{ margin-right:0; }
+.ot-focus{ margin-top:8px; font-size:15px; font-weight:800; color:#fff; }
+.ot-focus small{ font-weight:500; color:var(--dim); font-size:11px; margin-left:4px; }
+.ot-summary{ display:grid; grid-template-columns:repeat(auto-fit,minmax(70px,1fr)); gap:6px; margin-top:8px; }
+.ot-stat{ border:1px solid var(--line); border-radius:10px; padding:7px 8px; background:#0e1420; }
+.ot-stat span{ display:block; font-size:9.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); }
+.ot-stat b{ display:block; font-size:16px; margin-top:2px; color:#fff; font-variant-numeric:tabular-nums; }
+.ot-seedbar{ display:flex; gap:2px; margin-top:8px; border-radius:8px; overflow:hidden; }
+.ot-seedcell{ min-width:34px; padding:4px 5px; background:rgba(0,224,255,.10); border-left:2px solid rgba(0,224,255,.5);
+  display:flex; flex-direction:column; font-variant-numeric:tabular-nums; }
+.ot-seedcell span{ font-size:10px; font-weight:800; color:#fff; }
+.ot-seedcell em{ font-style:normal; font-size:10px; color:var(--dim); }
+.ot-mode{ display:inline-flex; margin-top:10px; border:1px solid var(--line-2); border-radius:999px; overflow:hidden; }
+.ot-mode button{ font-size:11px; font-weight:700; padding:5px 11px; color:var(--dim); }
+.ot-mode button[data-active="true"]{ background:rgba(255,196,0,.14); color:var(--gold); }
+.ot-tree{ margin-top:12px; }
+.ot-split{ display:flex; flex-direction:column; gap:6px; }
+.ot-q{ display:flex; flex-wrap:wrap; align-items:center; gap:6px; font-size:11.5px; color:var(--off); }
+.ot-q-tag{ font-size:9.5px; font-weight:800; letter-spacing:.08em; padding:2px 6px; border-radius:6px; background:rgba(255,255,255,.06); color:var(--dim); }
+.ot-q-tag.own{ background:rgba(255,196,0,.14); color:var(--gold); }
+.ot-score b{ color:#fff; font-variant-numeric:tabular-nums; }
+.ot-proj{ color:var(--dim); font-size:10.5px; }
+.ot-state{ display:inline-flex; align-items:center; gap:4px; font-size:9.5px; font-weight:800; letter-spacing:.08em; padding:1px 6px; border-radius:6px; }
+.ot-state.live{ color:var(--red); background:rgba(255,45,85,.10); }
+.ot-state.final{ color:var(--cyan); background:rgba(0,224,255,.08); }
+.ot-state.pre{ color:var(--dim); background:rgba(255,255,255,.05); }
+.ot-branch{ border-left:2px solid var(--line-2); padding-left:10px; margin-left:4px; }
+.ot-branch > summary{ list-style:none; cursor:pointer; display:flex; align-items:center; gap:7px; padding:5px 0; font-size:12.5px; color:var(--off); }
+.ot-branch > summary::-webkit-details-marker{ display:none; }
+.ot-branch > summary::before{ content:'▸'; color:var(--dim); font-size:10px; transition:transform .15s; }
+.ot-branch[open] > summary::before{ transform:rotate(90deg); }
+.ot-if{ font-size:9.5px; font-weight:800; letter-spacing:.1em; color:var(--gold); }
+.ot-who{ flex:1; min-width:0; }
+.ot-who b{ color:#fff; }
+.ot-p{ flex:none; font-size:11px; font-weight:800; color:var(--cyan); font-variant-numeric:tabular-nums; }
+.ot-kids{ padding:2px 0 8px 2px; }
+.ot-leaf{ border:1px solid var(--line); border-left:3px solid var(--ot-tone); border-radius:10px; padding:8px 10px; background:#0e1420; }
+.ot-leaf-head{ font-size:13px; font-weight:800; color:var(--ot-tone); }
+.ot-leaf-meta{ font-size:11.5px; color:var(--off); margin-top:3px; }
+.ot-leaf-path{ font-size:10.5px; color:var(--dim); margin-top:3px; font-variant-numeric:tabular-nums; }
+.ot-tight{ display:inline-block; font-size:9px; letter-spacing:.08em; padding:1px 5px; border-radius:5px; color:var(--gold); border:1px solid rgba(255,196,0,.4); vertical-align:middle; }
+.ot-swing{ margin-top:12px; border:1px solid rgba(255,196,0,.25); border-radius:10px; padding:9px 10px; background:rgba(255,196,0,.04); }
+.ot-swing-kicker{ font-size:9.5px; font-weight:800; letter-spacing:.1em; color:var(--gold); }
+.ot-swing-game{ font-size:13px; font-weight:800; color:#fff; margin:3px 0 4px; }
+.ot-swing ul{ margin:6px 0 0; padding:0; list-style:none; font-size:11.5px; color:var(--off); display:flex; flex-direction:column; gap:3px; }
+.ot-swing b{ color:#fff; }
+.ot-league{ margin-top:12px; }
+.ot-league > summary{ cursor:pointer; font-size:11px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--cyan); padding:4px 0; }
+.ot-table{ margin-top:6px; display:flex; flex-direction:column; gap:4px; }
+.ot-table-head{ display:flex; justify-content:space-between; font-size:9.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); }
+.ot-row{ display:grid; grid-template-columns:minmax(0,1.6fr) minmax(40px,1fr) auto; align-items:center; gap:8px; font-size:12px; color:var(--off); }
+.ot-row-team{ min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.ot-row-team small{ color:var(--dim); font-size:10px; margin-left:5px; }
+.ot-row-bar{ height:6px; border-radius:999px; background:rgba(255,255,255,.06); overflow:hidden; }
+.ot-row-bar i{ display:block; height:100%; background:linear-gradient(90deg,var(--cyan),var(--gold)); }
+.ot-row-p{ font-weight:800; color:#fff; font-variant-numeric:tabular-nums; text-align:right; }
+.ot-row-p small{ color:var(--gold); font-weight:700; margin-right:4px; }
+.ot-note{ font-size:12px; color:var(--off); margin-top:8px; }
+.ot-foot{ font-size:10.5px; color:var(--dim); margin-top:10px; line-height:1.45; }
+
 /* The Game of the Week header tag and the gold treatment on its card. */
 .mx-motw-tag{
   display:inline-flex; align-items:center; gap:5px; flex:none;
@@ -4664,6 +4739,8 @@ body.fsn-dd-lock{ overflow:hidden; }
       <p class="view-blurb">Every head-to-head result for the selected week, with team scores and the difference that decided each game.</p>
     </header>
     <div id="matchupWeekScrubber" class="px-4 pb-3 max-w-4xl mx-auto w-full"></div>
+    <!-- Outcome Tree: every way the open games can still break (FSNOutcomes). -->
+    <div id="outcomeTreePanel" class="px-4 pb-3 max-w-4xl lg:max-w-5xl mx-auto w-full"></div>
     <!-- Desktop: two balanced columns so wide screens stop stretching a single
          card across the whole viewport; mobile stays a single stack. -->
     <div class="px-4 grid grid-cols-1 lg:grid-cols-2 gap-3 max-w-4xl lg:max-w-5xl mx-auto w-full" id="matchupList"></div>
@@ -24933,6 +25010,821 @@ return {
 
 <script>
 /* ============================================================================
+   FANTASY SPORTS NETWORK — OUTCOME TREES
+   "What has to happen for me to get in?" answered from the league's own live
+   board. For the selected week this engine takes every matchup that has not
+   been settled, prices it from the live scoreboard (banked points, live
+   projection, starters still to play), enumerates every way the slate can
+   break, re-runs the standings for each branch with the same ordering the
+   Playoff Picture uses (win% → points for → point differential → name), and
+   then folds those branches into a decision tree for one franchise: the
+   fewest "if X beats Y" questions that pin down where it finishes.
+
+   Two modes, chosen by FSNIntel.playoffPicture(week):
+     regular   — branches the week's pending games; on the final regular-season
+                 week the leaves are final seeds, earlier weeks report
+                 clinched / alive / eliminated after this week.
+     playoffs  — walks the real championship bracket (ESPN's stamped seeds,
+                 standard fixed bracket) and prices every path to the title,
+                 live games from the scoreboard and future rounds from the
+                 season model (FSNIntel.winProbability).
+
+   SCOPE (CLAUDE.md rule 1). Its own top-level block, exposed on window, like
+   FSNRecordBook. It reads only globals published by block 1 (LeagueData,
+   leagueScopeToken, scheduleStarterEntries, scheduleEntryState,
+   scheduleMatchupNarrativeFinal) and FSNIntel's public API. Everything it
+   declares is private to this closure.
+
+   NON-REGRESSION (rule 2). Strictly read-only and additive: it never writes to
+   LeagueData, never touches the history pipeline or the News Desk, and keys
+   its own cache. The live probabilities are deterministic for a given payload
+   (no Math.random, no clock), so two readers on the same refresh see the
+   same tree.
+
+   PROBABILITY MODEL. A side's remaining score is the gap between its live
+   projection and its banked points; its spread shrinks with the number of
+   starters still to play (c²·R²/k + 4k, c = 0.53, calibrated so a full,
+   unplayed game carries FSNIntel's 30-point margin SD). A game whose starters
+   are all done is locked to its scoreboard result. Points-for in each branch
+   uses the conditional expected margin given that branch's winner, and any
+   seed that turns on a points-for gap inside PF_TIGHT is flagged as tight.
+============================================================================ */
+window.FSNOutcomes = (function(){
+'use strict';
+
+const SPREAD_C = 0.53;
+const MARGIN_SD_FULL = 30;
+const LINEUP_FALLBACK = 9;
+const MAX_ENUMERATED_GAMES = 12;      // 4,096 branches
+const PF_TIGHT = 15;                  // a points-for tiebreak inside this is a coin flip on Monday night
+const EPS = 1e-12;
+
+let cache = new Map();
+LeagueData.subscribe(()=>{ cache.clear(); });
+
+/* Key built outside the try (rule 3): a scoping bug in the key must surface,
+   not be cached as null. */
+function memo(key, fn){
+  const k = leagueScopeToken() + '|' + key;
+  if(cache.has(k)) return cache.get(k);
+  let value;
+  try{
+    value = fn();
+  }catch(err){
+    console.error('[FSNOutcomes] ' + key + ' could not be computed for ' + k, err);
+    value = null;
+  }
+  cache.set(k, value);
+  return value;
+}
+
+const num = (v)=>{
+  if(v == null || v === '' || typeof v === 'boolean') return null;
+  const n = Number(v);
+  return Number.isFinite(n) ? n : null;
+};
+
+function erf(x){
+  const s = x < 0 ? -1 : 1;
+  const ax = Math.abs(x);
+  const t = 1 / (1 + 0.3275911 * ax);
+  const y = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-ax * ax);
+  return s * y;
+}
+const Phi = (z)=> 0.5 * (1 + erf(z / Math.SQRT2));
+const phi = (z)=> Math.exp(-z * z / 2) / Math.sqrt(2 * Math.PI);
+
+const isRegular = g=> !g || !g.playoffTierType || String(g.playoffTierType).toUpperCase() === 'NONE';
+const isWinners = g=> g && String(g.playoffTierType || '').toUpperCase() === 'WINNERS_BRACKET';
+
+/* Mirrors playoffPicture's gameDecided exactly, so this engine branches on
+   precisely the games the standings have not yet counted. */
+function officiallyDecided(g, w){
+  const period = Number(g.matchupPeriodId || 0);
+  const hs = Number(g.home && g.home.totalPoints || 0);
+  const as = Number(g.away && g.away.totalPoints || 0);
+  const winner = String(g.winner || '').toUpperCase();
+  return (hs > 0 || as > 0) && (winner !== '' && winner !== 'UNDECIDED' || period < w);
+}
+
+/* ---- one side's live state ---- */
+function sideState(rawSide){
+  const starters = scheduleStarterEntries(rawSide);
+  if(!starters.length) return { starters:0, remaining:null };
+  const remaining = starters.filter(e=> scheduleEntryState(e) !== 'final').length;
+  return { starters:starters.length, remaining };
+}
+
+function sideVariance(remainingPts, remainingStarters, projected){
+  if(!(remainingPts > 0) && !(remainingStarters > 0)) return 0;
+  let k = remainingStarters;
+  if(k == null){
+    k = projected > 0 ? Math.max(1, Math.round(LINEUP_FALLBACK * remainingPts / projected)) : LINEUP_FALLBACK;
+  }
+  if(k <= 0) return 0;
+  const r = Math.max(0, remainingPts || 0);
+  return SPREAD_C * SPREAD_C * r * r / k + 4 * k;
+}
+
+/* Price one game from the live scoreboard. `live` is the matching
+   LeagueData.getWeekMatchups() row; `ppg` supplies a fallback expectation for
+   a side with no projection at all. */
+function priceGame(raw, live, homeTeam, awayTeam, ppgOf, modelWeek){
+  const actH = num(live && live.homeActual) || 0;
+  const actA = num(live && live.awayActual) || 0;
+  const projH = num(live && (live.homeLiveProjected || live.homeProjected));
+  const projA = num(live && (live.awayLiveProjected || live.awayProjected));
+  const locked = !!scheduleMatchupNarrativeFinal(raw);
+  const started = actH > 0 || actA > 0;
+  const state = locked ? 'final' : (started ? 'live' : 'pre');
+  const hState = sideState(raw && raw.home);
+  const aState = sideState(raw && raw.away);
+
+  const out = {
+    raw, homeTeam, awayTeam, state, locked,
+    homeActual:actH, awayActual:actA,
+    homeProjected:projH, awayProjected:projA,
+    homeRemaining:hState.remaining, awayRemaining:aState.remaining,
+    expH:0, expA:0, sigma:0, pHome:0.5, source:'',
+  };
+
+  if(locked){
+    out.expH = actH; out.expA = actA;
+    out.pHome = actH > actA ? 1 : (actA > actH ? 0 : 0.5);
+    out.source = 'final';
+    return out;
+  }
+
+  if(projH != null && projA != null && projH > 0 && projA > 0){
+    const eH = Math.max(projH, actH), eA = Math.max(projA, actA);
+    const vH = sideVariance(eH - actH, hState.remaining, eH);
+    const vA = sideVariance(eA - actA, aState.remaining, eA);
+    const sigma = Math.sqrt(vH + vA);
+    const mu = eH - eA;
+    out.expH = eH; out.expA = eA; out.sigma = sigma;
+    out.pHome = sigma > 0 ? Math.min(0.9995, Math.max(0.0005, Phi(mu / sigma))) : (mu > 0 ? 1 : (mu < 0 ? 0 : 0.5));
+    out.source = started ? 'live-projection' : 'projection';
+    return out;
+  }
+
+  /* No usable projection: fall back to the season model before kickoff and to
+     a scoring-average read while live. Both are labelled as such. */
+  const ppgH = ppgOf(homeTeam), ppgA = ppgOf(awayTeam);
+  out.expH = Math.max(actH, ppgH);
+  out.expA = Math.max(actA, ppgA);
+  if(!started){
+    let p = null;
+    try{
+      p = num(FSNIntel.winProbability(Math.max(1, modelWeek), homeTeam, awayTeam));
+    }catch(err){
+      console.warn('[FSNOutcomes] season-model price unavailable for ' + homeTeam.name + ' vs ' + awayTeam.name, err);
+      p = null;
+    }
+    out.sigma = MARGIN_SD_FULL;
+    out.pHome = p != null ? p / 100 : Math.min(0.95, Math.max(0.05, Phi((out.expH - out.expA) / MARGIN_SD_FULL)));
+    out.source = 'season-model';
+  } else {
+    out.sigma = MARGIN_SD_FULL * 0.6;
+    out.pHome = Math.min(0.9995, Math.max(0.0005, Phi((out.expH - out.expA) / out.sigma)));
+    out.source = 'scoring-average';
+  }
+  return out;
+}
+
+/* Expected final scores given who wins this branch — the conditional mean of
+   a normal margin truncated at zero, split around the expected total. */
+function branchFinals(m, homeWins){
+  if(m.locked || !(m.sigma > 0)) return { h:m.expH, a:m.expA };
+  const mu = m.expH - m.expA, s = m.sigma, z = mu / s;
+  const P = Phi(z);
+  let em;
+  if(homeWins) em = P > 1e-9 ? mu + s * phi(z) / P : Math.max(mu, 0.1);
+  else em = (1 - P) > 1e-9 ? mu - s * phi(z) / (1 - P) : Math.min(mu, -0.1);
+  const total = m.expH + m.expA;
+  return {
+    h: Math.max(m.homeActual, (total + em) / 2),
+    a: Math.max(m.awayActual, (total - em) / 2),
+  };
+}
+
+function liveRowFor(weekGames, raw){
+  return weekGames.find(x=> x.raw === raw) ||
+    weekGames.find(x=> x.homeTeam && x.awayTeam &&
+      String(x.homeTeam.id) === String(raw.home && raw.home.teamId) &&
+      String(x.awayTeam.id) === String(raw.away && raw.away.teamId)) || null;
+}
+
+function weekGamesOf(w){
+  try{
+    return LeagueData.getWeekMatchups(w) || [];
+  }catch(err){
+    console.error('[FSNOutcomes] the Week ' + w + ' scoreboard could not be read; pricing falls back to the season model.', err);
+    return [];
+  }
+}
+
+function entropy(dist, total){
+  let h = 0;
+  Object.keys(dist).forEach(k=>{
+    const p = dist[k] / total;
+    if(p > EPS) h -= p * Math.log(p);
+  });
+  return h;
+}
+
+/* ============================================================
+   REGULAR SEASON
+============================================================ */
+function regular(w){
+  return memo('regular:' + w, ()=>{
+    const pic = FSNIntel.playoffPicture(w);
+    if(!pic || pic.inPlayoffs || w > pic.regularSeasonEnd) return null;
+
+    const d = LeagueData.espnData || {};
+    const schedule = Array.isArray(d.schedule) ? d.schedule : [];
+    const rows = pic.rows.map(r=>({
+      team:r.team, units:r.units, pf:r.pf, pa:r.pa, games:r.games,
+      remaining:r.remainingGames, seedNow:r.seed, record:r.record, ppg:r.ppg,
+    }));
+    const idxById = {};
+    rows.forEach((r,i)=> idxById[String(r.team.id)] = i);
+    const ppgOf = t=>{
+      const r = rows[idxById[String(t.id)]];
+      return r && r.ppg > 0 ? r.ppg : 100;
+    };
+
+    const weekGames = weekGamesOf(w);
+    const pendingRaw = schedule.filter(g=> g && g.home && g.away && isRegular(g) &&
+      Number(g.matchupPeriodId || 0) === w && !officiallyDecided(g, w) &&
+      idxById[String(g.home.teamId)] != null && idxById[String(g.away.teamId)] != null);
+    if(!pendingRaw.length) return null;
+
+    const games = [];
+    const lockedGames = [];
+    pendingRaw.forEach(raw=>{
+      const hi = idxById[String(raw.home.teamId)], ai = idxById[String(raw.away.teamId)];
+      const m = priceGame(raw, liveRowFor(weekGames, raw), rows[hi].team, rows[ai].team, ppgOf, w - 1);
+      m.hi = hi; m.ai = ai;
+      (m.locked ? lockedGames : games).push(m);
+    });
+
+    if(games.length > MAX_ENUMERATED_GAMES){
+      console.warn('[FSNOutcomes] Week ' + w + ' has ' + games.length +
+        ' open games; the outcome tree enumerates at most ' + MAX_ENUMERATED_GAMES + '.');
+      return { mode:'unsupported', week:w, reason:'too-many-games', openGames:games.length };
+    }
+
+    /* Base: every settled result plus the games whose starters are all done. */
+    const baseUnits = rows.map(r=> r.units);
+    const basePf = rows.map(r=> r.pf);
+    const basePa = rows.map(r=> r.pa);
+    const baseGames = rows.map(r=> r.games);
+    const future = rows.map(r=> r.remaining);
+    lockedGames.forEach(m=>{
+      const h = m.homeActual, a = m.awayActual;
+      baseUnits[m.hi] += h > a ? 2 : (h === a ? 1 : 0);
+      baseUnits[m.ai] += a > h ? 2 : (h === a ? 1 : 0);
+      basePf[m.hi] += h; basePa[m.hi] += a; baseGames[m.hi]++;
+      basePf[m.ai] += a; basePa[m.ai] += h; baseGames[m.ai]++;
+      future[m.hi]--; future[m.ai]--;
+    });
+    games.forEach(m=>{ future[m.hi]--; future[m.ai]--; });
+    for(let i=0; i<future.length; i++) future[i] = Math.max(0, future[i]);
+
+    const finalWeek = w >= pic.regularSeasonEnd || future.every(f=> f === 0);
+    const field = pic.playoffTeamCount;
+    const byeCount = pic.byeCount;
+    const shapePairs = bracketPairs(field, byeCount);
+
+    const n = rows.length;
+    const scenarios = [];
+    const count = 1 << games.length;
+    const finals = games.map(m=> [branchFinals(m, false), branchFinals(m, true)]);
+
+    for(let mask=0; mask<count; mask++){
+      let prob = 1;
+      const units = baseUnits.slice(), pf = basePf.slice(), pa = basePa.slice(), gp = baseGames.slice();
+      for(let i=0; i<games.length; i++){
+        const m = games[i];
+        const homeWins = !!(mask & (1 << i));
+        prob *= homeWins ? m.pHome : (1 - m.pHome);
+        const f = finals[i][homeWins ? 1 : 0];
+        units[homeWins ? m.hi : m.ai] += 2;
+        pf[m.hi] += f.h; pa[m.hi] += f.a; gp[m.hi]++;
+        pf[m.ai] += f.a; pa[m.ai] += f.h; gp[m.ai]++;
+      }
+      const order = [];
+      for(let i=0; i<n; i++) order.push(i);
+      const pct = i=> gp[i] ? units[i] / (2 * gp[i]) : 0;
+      order.sort((a,b)=>
+        (pct(b) - pct(a)) || (pf[b] - pf[a]) || ((pf[b] - pa[b]) - (pf[a] - pa[a])) ||
+        String(rows[a].team.name).localeCompare(String(rows[b].team.name)));
+      const seeds = new Array(n);
+      order.forEach((idx, pos)=> seeds[idx] = pos + 1);
+
+      const tiers = new Array(n);
+      const tight = new Array(n).fill(false);
+      if(finalWeek){
+        for(let i=0; i<n; i++){
+          const s = seeds[i];
+          tiers[i] = (byeCount > 0 && s <= byeCount) ? 'bye' : (s <= field ? 'playoffs' : 'out');
+        }
+        /* A tier line decided by points for inside PF_TIGHT is flagged. */
+        const lines = [byeCount, field].filter(x=> x > 0 && x < n);
+        lines.forEach(line=>{
+          const a = order[line - 1], b = order[line];
+          if(pct(a) === pct(b) && Math.abs(pf[a] - pf[b]) < PF_TIGHT){ tight[a] = true; tight[b] = true; }
+        });
+      } else {
+        const maxFinal = units.map((u,i)=> u + future[i] * 2);
+        const clinched = (i, slots)=>{
+          let c = 0;
+          for(let j=0; j<n; j++) if(j !== i && maxFinal[j] >= units[i]) c++;
+          return c <= slots - 1;
+        };
+        const eliminated = (i, slots)=>{
+          let c = 0;
+          for(let j=0; j<n; j++) if(j !== i && units[j] > maxFinal[i]) c++;
+          return c >= slots;
+        };
+        for(let i=0; i<n; i++){
+          tiers[i] = (byeCount > 0 && clinched(i, byeCount)) ? 'bye-clinched'
+            : clinched(i, field) ? 'clinched'
+            : eliminated(i, field) ? 'eliminated' : 'alive';
+        }
+      }
+
+      /* Round-one opponent for every playoff seed in this branch. */
+      const opp = new Array(n).fill(-1);
+      if(finalWeek){
+        shapePairs.forEach(p=>{
+          const a = order[p[0] - 1], b = order[p[1] - 1];
+          if(a != null && b != null){ opp[a] = b; opp[b] = a; }
+        });
+      }
+      scenarios.push({ mask, prob, seeds, tiers, tight, opp, units });
+    }
+
+    /* ---- league-wide odds ---- */
+    const teams = rows.map((r,i)=>{
+      const seedDist = {}, tierDist = {};
+      let pPlayoffs = 0, pBye = 0, pTight = 0;
+      scenarios.forEach(s=>{
+        seedDist[s.seeds[i]] = (seedDist[s.seeds[i]] || 0) + s.prob;
+        tierDist[s.tiers[i]] = (tierDist[s.tiers[i]] || 0) + s.prob;
+        if(s.tiers[i] === 'bye' || s.tiers[i] === 'playoffs' || s.tiers[i] === 'bye-clinched' || s.tiers[i] === 'clinched') pPlayoffs += s.prob;
+        if(s.tiers[i] === 'bye' || s.tiers[i] === 'bye-clinched') pBye += s.prob;
+        if(s.tight[i]) pTight += s.prob;
+      });
+      const seedsSeen = Object.keys(seedDist).map(Number).sort((a,b)=> a-b);
+      const gi = games.findIndex(m=> m.hi === i || m.ai === i);
+      const li = lockedGames.findIndex(m=> m.hi === i || m.ai === i);
+      return {
+        idx:i, team:r.team, record:r.record, seedNow:r.seedNow,
+        seedDist, tierDist, pPlayoffs, pBye, pTight,
+        seedLo:seedsSeen[0], seedHi:seedsSeen[seedsSeen.length - 1],
+        entropy:entropy(tierDist, 1),
+        gameIndex:gi, locked: gi < 0 && li >= 0 ? lockedGames[li] : null,
+      };
+    });
+
+    /* ---- leverage: how much each open game moves the league ---- */
+    const leverage = games.map((m, gi)=>{
+      let pH = 0;
+      const inH = new Array(n).fill(0), inA = new Array(n).fill(0);
+      scenarios.forEach(s=>{
+        const homeWins = !!(s.mask & (1 << gi));
+        if(homeWins) pH += s.prob;
+        for(let i=0; i<n; i++){
+          const inside = s.tiers[i] === 'bye' || s.tiers[i] === 'playoffs' || s.tiers[i] === 'bye-clinched' || s.tiers[i] === 'clinched';
+          if(inside){ if(homeWins) inH[i] += s.prob; else inA[i] += s.prob; }
+        }
+      });
+      const pA = 1 - pH;
+      let swing = 0;
+      const movers = [];
+      for(let i=0; i<n; i++){
+        const a = pH > EPS ? inH[i] / pH : 0, b = pA > EPS ? inA[i] / pA : 0;
+        const delta = a - b;
+        swing += Math.abs(delta);
+        if(Math.abs(delta) > 0.005) movers.push({ team:rows[i].team, ifHome:a, ifAway:b });
+      }
+      movers.sort((x,y)=> Math.abs(y.ifHome - y.ifAway) - Math.abs(x.ifHome - x.ifAway));
+      return { game:m, gameIndex:gi, swing, movers };
+    }).sort((a,b)=> (b.swing - a.swing) || (a.gameIndex - b.gameIndex));
+
+    return {
+      mode:'regular', week:w, finalWeek, field, byeCount, regularSeasonEnd:pic.regularSeasonEnd,
+      rows, games, lockedGames, scenarios, teams, leverage, shapePairs,
+      scenarioCount:count,
+    };
+  });
+}
+
+/* Round-one pairings by seed for a field with `byeCount` byes. */
+function bracketPairs(field, byeCount){
+  const pairs = [];
+  let hi = byeCount + 1, lo = field;
+  while(hi < lo){ pairs.push([hi, lo]); hi++; lo--; }
+  return pairs;
+}
+
+const TIER_COPY = {
+  'bye':          { head:'Earns a first-round bye', tone:'gold' },
+  'playoffs':     { head:'Makes the playoffs', tone:'cyan' },
+  'out':          { head:'Misses the playoffs', tone:'red' },
+  'bye-clinched': { head:'Clinches a first-round bye', tone:'gold' },
+  'clinched':     { head:'Clinches a playoff spot', tone:'cyan' },
+  'eliminated':   { head:'Eliminated from the playoff race', tone:'red' },
+  'alive':        { head:'Still alive heading into next week', tone:'dim' },
+};
+const TIER_RANK = { 'bye':0, 'bye-clinched':0, 'playoffs':1, 'clinched':1, 'alive':2, 'out':3, 'eliminated':3 };
+
+function regularTree(w, teamId, keyMode){
+  const model = regular(w);
+  if(!model || model.mode !== 'regular') return null;
+  const focal = model.rows.findIndex(r=> String(r.team.id) === String(teamId));
+  if(focal < 0) return null;
+  const mode = keyMode === 'seed' ? 'seed' : 'tier';
+  return memo('regularTree:' + w + ':' + teamId + ':' + mode, ()=>{
+    const games = model.games;
+    const keyOf = s=> mode === 'seed' ? ('seed:' + s.seeds[focal]) : s.tiers[focal];
+    const ownGame = games.findIndex(m=> m.hi === focal || m.ai === focal);
+
+    const leafOf = (subset, total)=>{
+      const seedDist = {}, oppDist = {};
+      let tightP = 0;
+      const tierDist = {};
+      subset.forEach(s=>{
+        seedDist[s.seeds[focal]] = (seedDist[s.seeds[focal]] || 0) + s.prob;
+        tierDist[s.tiers[focal]] = (tierDist[s.tiers[focal]] || 0) + s.prob;
+        if(s.opp[focal] >= 0) oppDist[s.opp[focal]] = (oppDist[s.opp[focal]] || 0) + s.prob;
+        if(s.tight[focal]) tightP += s.prob;
+      });
+      const tiers = Object.keys(tierDist).sort((a,b)=> (tierDist[b] - tierDist[a]) || (TIER_RANK[a] - TIER_RANK[b]));
+      const topTier = tiers[0];
+      const seeds = Object.keys(seedDist).map(Number).sort((a,b)=> a-b)
+        .map(seed=>({ seed, p:seedDist[seed] / total }));
+      const opponents = Object.keys(oppDist).map(Number)
+        .map(i=>({ team:model.rows[i].team, p:oppDist[i] / total }))
+        .sort((a,b)=> (b.p - a.p) || String(a.team.name).localeCompare(String(b.team.name)));
+      const copy = TIER_COPY[topTier] || { head:topTier, tone:'dim' };
+      let head = copy.head;
+      if(mode === 'seed' && seeds.length === 1){
+        head = topTier === 'out' || topTier === 'eliminated'
+          ? (model.finalWeek ? 'Finishes #' + seeds[0].seed + ' — out of the playoffs' : copy.head + ' (#' + seeds[0].seed + ')')
+          : (model.finalWeek ? 'Locks the #' + seeds[0].seed + ' seed' : copy.head + ' — sits #' + seeds[0].seed);
+      }
+      return {
+        type:'leaf', prob:total, tier:topTier, mixed:tiers.length > 1,
+        head, tone:copy.tone, seeds, opponents, tight: tightP / total > 0.05,
+      };
+    };
+
+    const build = (subset, fixed)=>{
+      let total = 0;
+      const dist = {};
+      subset.forEach(s=>{ total += s.prob; const k = keyOf(s); dist[k] = (dist[k] || 0) + s.prob; });
+      const keys = Object.keys(dist).filter(k=> dist[k] / total > 1e-9);
+      const open = [];
+      for(let i=0; i<games.length; i++) if(!fixed[i]) open.push(i);
+      if(keys.length <= 1 || !open.length) return leafOf(subset, total);
+
+      let pick = -1;
+      if(ownGame >= 0 && !fixed[ownGame]) pick = ownGame;
+      else {
+        const h0 = entropy(dist, total);
+        let best = -1, bestGain = -Infinity;
+        open.forEach(gi=>{
+          const dh = {}, da = {};
+          let th = 0, ta = 0;
+          subset.forEach(s=>{
+            const k = keyOf(s);
+            if(s.mask & (1 << gi)){ dh[k] = (dh[k] || 0) + s.prob; th += s.prob; }
+            else { da[k] = (da[k] || 0) + s.prob; ta += s.prob; }
+          });
+          const gain = h0 - ((th > EPS ? th * entropy(dh, th) : 0) + (ta > EPS ? ta * entropy(da, ta) : 0)) / total;
+          if(gain > bestGain + 1e-12){ bestGain = gain; best = gi; }
+        });
+        pick = best;
+        if(bestGain <= 1e-9){
+          /* Nothing separates outcomes on its own (an either/or that needs two
+             results together): split on the first game that matters at all. */
+          pick = open.find(gi=>{
+            const seen = [{}, {}];
+            subset.forEach(s=>{ seen[(s.mask >> gi) & 1][keyOf(s)] = true; });
+            return Object.keys(seen[0]).sort().join('|') !== Object.keys(seen[1]).sort().join('|');
+          });
+          if(pick == null) return leafOf(subset, total);
+        }
+      }
+
+      const m = games[pick];
+      const next = fixed.slice(); next[pick] = true;
+      const homeSet = subset.filter(s=> s.mask & (1 << pick));
+      const awaySet = subset.filter(s=> !(s.mask & (1 << pick)));
+      const branch = (set, winner, loser)=>{
+        const p = set.reduce((a,s)=> a + s.prob, 0);
+        return { winner, loser, condProb: total > EPS ? p / total : 0, node: build(set, next) };
+      };
+      const children = [branch(homeSet, m.homeTeam, m.awayTeam), branch(awaySet, m.awayTeam, m.homeTeam)]
+        .filter(c=> c.condProb > 1e-9)
+        .sort((a,b)=> b.condProb - a.condProb);
+      if(children.length === 1) return children[0].node;
+      return { type:'split', prob:total, game:m, own: pick === ownGame, children };
+    };
+
+    const fixed = games.map(()=> false);
+    const root = build(model.scenarios, fixed);
+    const team = model.teams[focal];
+    return {
+      mode:'regular', week:w, keyMode:mode, team:team.team, summary:team,
+      finalWeek:model.finalWeek, root,
+      decisive:countSplits(root),
+    };
+  });
+}
+
+function countSplits(node){
+  if(!node || node.type !== 'split') return 0;
+  return 1 + Math.max.apply(null, node.children.map(c=> countSplits(c.node)));
+}
+
+/* ============================================================
+   PLAYOFFS — the championship bracket
+============================================================ */
+function bracketOrder(size){
+  let order = [1];
+  while(order.length < size){
+    const n = order.length * 2;
+    const next = [];
+    order.forEach(s=>{ next.push(s); next.push(n + 1 - s); });
+    order = next;
+  }
+  return order;
+}
+
+function playoffs(w){
+  return memo('playoffs:' + w, ()=>{
+    const pic = FSNIntel.playoffPicture(w);
+    if(!pic || !pic.inPlayoffs) return null;
+    const teams = LeagueData.getTeams();
+    const field = pic.playoffTeamCount;
+    let size = 2;
+    while(size < field) size *= 2;
+
+    const seedTeam = {};
+    Object.keys(pic.officialSeeds || {}).forEach(id=>{
+      const t = teams.find(x=> String(x.id) === String(id));
+      if(t) seedTeam[pic.officialSeeds[id]] = t;
+    });
+    /* Bye seeds never appear on a round-one game, so fill every seed the
+       bracket games did not stamp: the team's own playoffSeed first, then the
+       standings order. */
+    const placed = ()=> Object.keys(seedTeam).map(s=> String(seedTeam[s].id));
+    for(let s=1; s<=field; s++){
+      if(seedTeam[s]) continue;
+      const t = teams.find(x=> Number(x.playoffSeed) === s && placed().indexOf(String(x.id)) < 0);
+      if(t) seedTeam[s] = t;
+    }
+    for(let s=1; s<=field; s++){
+      if(seedTeam[s]) continue;
+      const r = pic.rows.find(x=> x.seed === s && placed().indexOf(String(x.team.id)) < 0);
+      if(r) seedTeam[s] = r.team;
+    }
+    const seedOf = {};
+    Object.keys(seedTeam).forEach(s=> seedOf[String(seedTeam[s].id)] = Number(s));
+
+    const d = LeagueData.espnData || {};
+    const schedule = Array.isArray(d.schedule) ? d.schedule : [];
+    const bracketRaw = schedule.filter(g=> g && g.home && g.away && isWinners(g));
+    const weekGames = weekGamesOf(w);
+    const modelWeek = Math.max(1, pic.regularSeasonEnd || (w - 1));
+    const rowFor = t=> pic.rows.find(r=> String(r.team.id) === String(t.id));
+    const ppgOf = t=>{ const r = rowFor(t); return r && r.ppg > 0 ? r.ppg : 100; };
+
+    /* This week's bracket games, priced live; earlier ones settled. */
+    const thisWeek = [];
+    const settled = {};
+    const pairKey = (a,b)=> [String(a), String(b)].sort().join('~');
+    bracketRaw.forEach(raw=>{
+      const period = Number(raw.matchupPeriodId || 0);
+      const home = teams.find(t=> String(t.id) === String(raw.home.teamId));
+      const away = teams.find(t=> String(t.id) === String(raw.away.teamId));
+      if(!home || !away) return;
+      const hs = Number(raw.home.totalPoints || 0), as = Number(raw.away.totalPoints || 0);
+      if(period < w){
+        if(hs + as > 0) settled[pairKey(home.id, away.id)] = hs >= as ? String(home.id) : String(away.id);
+        return;
+      }
+      if(period !== w) return;
+      const m = priceGame(raw, liveRowFor(weekGames, raw), home, away, ppgOf, modelWeek);
+      thisWeek.push(m);
+      if(m.locked && m.homeActual !== m.awayActual){
+        settled[pairKey(home.id, away.id)] = m.homeActual > m.awayActual ? String(home.id) : String(away.id);
+      }
+    });
+
+    /* Fixed-bracket sanity: every game this week must pair seeds from sibling
+       blocks of the same size. A league that reseeds fails this and gets the
+       live board without title odds rather than a wrong bracket. */
+    const order = bracketOrder(size);
+    const pos = {};
+    order.forEach((s,i)=> pos[s] = i);
+    const blockSize = (sa, sb)=>{
+      let a = pos[sa], b = pos[sb], bs = 1;
+      while(a !== b){ a = a >> 1; b = b >> 1; bs *= 2; }
+      return bs;
+    };
+    const sizes = thisWeek.map(m=>{
+      const a = seedOf[String(m.homeTeam.id)], b = seedOf[String(m.awayTeam.id)];
+      return a && b && pos[a] != null && pos[b] != null ? blockSize(a, b) : 0;
+    });
+    const fixedBracket = sizes.length > 0 && sizes.every(s=> s > 0 && s === sizes[0]);
+
+    const liveByPair = {};
+    thisWeek.forEach(m=> liveByPair[pairKey(m.homeTeam.id, m.awayTeam.id)] = m);
+
+    const pBeats = (a, b, forced)=>{
+      const k = pairKey(a.id, b.id);
+      if(forced && forced[k]) return forced[k] === String(a.id) ? 1 : 0;
+      if(settled[k]) return settled[k] === String(a.id) ? 1 : 0;
+      const m = liveByPair[k];
+      if(m) return String(m.homeTeam.id) === String(a.id) ? m.pHome : 1 - m.pHome;
+      try{
+        const p = num(FSNIntel.winProbability(modelWeek, a, b));
+        return p != null ? p / 100 : 0.5;
+      }catch(err){
+        console.warn('[FSNOutcomes] season-model price unavailable for ' + a.name + ' vs ' + b.name, err);
+        return 0.5;
+      }
+    };
+
+    const teamById = {};
+    Object.keys(seedTeam).forEach(s=> teamById[String(seedTeam[s].id)] = seedTeam[s]);
+    /* Winner distribution of the block covering order[lo, lo+len). */
+    const blockDist = (lo, len, forced)=>{
+      if(len === 1){
+        const s = order[lo];
+        const t = s <= field ? seedTeam[s] : null;
+        const out = {};
+        if(t) out[String(t.id)] = 1;
+        return out;
+      }
+      const half = len / 2;
+      const L = blockDist(lo, half, forced), R = blockDist(lo + half, half, forced);
+      if(!Object.keys(L).length) return R;
+      if(!Object.keys(R).length) return L;
+      const out = {};
+      Object.keys(L).forEach(a=>{
+        Object.keys(R).forEach(b=>{
+          const joint = L[a] * R[b];
+          if(joint <= 0) return;
+          const p = pBeats(teamById[a], teamById[b], forced);
+          out[a] = (out[a] || 0) + joint * p;
+          out[b] = (out[b] || 0) + joint * (1 - p);
+        });
+      });
+      return out;
+    };
+
+    const title = fixedBracket ? blockDist(0, size, null) : null;
+    const alive = Object.keys(teamById).filter(id=> !title || (title[id] || 0) > 1e-9);
+
+    return {
+      mode:'playoffs', week:w, field, size, order, seedTeam, seedOf, teamById,
+      games:thisWeek, fixedBracket, title, alive,
+      blockDist, pairKey, pos, blockSize, settled,
+    };
+  });
+}
+
+function playoffTree(w, teamId){
+  const model = playoffs(w);
+  if(!model || model.mode !== 'playoffs') return null;
+  const id = String(teamId);
+  const seed = model.seedOf[id];
+  const team = model.teamById[id];
+  if(!team || !seed) return { mode:'playoffs', week:w, team:null, root:null, notInField:true };
+  return memo('playoffTree:' + w + ':' + id, ()=>{
+    const out = (head)=>({ type:'leaf', prob:1, head, tone:'red', seeds:[], opponents:[], titleOdds:0 });
+    const titleOdds = model.title ? (model.title[id] || 0) : null;
+    const own = model.games.find(m=> String(m.homeTeam.id) === id || String(m.awayTeam.id) === id) || null;
+    const lostEarlier = Object.keys(model.settled).some(k=> k.split('~').indexOf(id) >= 0 && model.settled[k] !== id &&
+      !(own && model.pairKey(own.homeTeam.id, own.awayTeam.id) === k));
+    if(lostEarlier || (model.title && titleOdds <= 1e-9 && !(own && !own.locked))){
+      return { mode:'playoffs', week:w, team, seed, titleOdds:0, root:out('Out of the championship bracket') };
+    }
+
+    /* The block this team owns once this week is through: the game's block, or
+       its bye pair. The next opponent comes out of the sibling block. */
+    const p = model.pos[seed];
+    let len = 2;
+    if(own){
+      const other = String(own.homeTeam.id) === id ? own.awayTeam : own.homeTeam;
+      len = model.blockSize(seed, model.seedOf[String(other.id)]);
+    }
+    const isFinal = len >= model.size;
+    const sibLen = len;
+    const sibLo = (Math.floor(p / len) ^ 1) * len;
+    const sibGame = isFinal ? null : (model.games.find(m=>{
+      if(m === own) return false;
+      const a = model.pos[model.seedOf[String(m.homeTeam.id)]];
+      return a != null && Math.floor(a / sibLen) === sibLo / sibLen;
+    }) || null);
+
+    const forcedFor = (pairs)=>{
+      const f = {};
+      pairs.forEach(x=> f[model.pairKey(x.winner.id, x.loser.id)] = String(x.winner.id));
+      return f;
+    };
+    const titleGiven = (forced)=> model.fixedBracket ? (model.blockDist(0, model.size, forced)[id] || 0) : null;
+
+    const winLeaf = (forced, prob, prefix)=>{
+      if(isFinal) return { type:'leaf', prob, head:'Wins the championship', tone:'gold', seeds:[], opponents:[], titleOdds:1 };
+      const nextDist = model.fixedBracket ? model.blockDist(sibLo, sibLen, forced) : {};
+      const opponents = Object.keys(nextDist).map(k=>({ team:model.teamById[k], p:nextDist[k] }))
+        .filter(o=> o.team && o.p > 1e-9).sort((a,b)=> b.p - a.p);
+      const head = opponents.length === 1
+        ? prefix + '#' + model.seedOf[String(opponents[0].team.id)] + ' ' + opponents[0].team.name
+        : (own ? 'Advances to the next round' : 'Waits on the other side of the bracket');
+      return { type:'leaf', prob, head, tone:own ? 'cyan' : 'gold', seeds:[], opponents, titleOdds:titleGiven(forced) };
+    };
+    const prefix = own ? 'Advances — next up: ' : 'Next up: ';
+
+    const expandSibling = (baseForced, prob)=>{
+      if(!sibGame || sibGame.locked) return winLeaf(baseForced, prob, prefix);
+      const kids = [
+        { winner:sibGame.homeTeam, loser:sibGame.awayTeam, condProb:sibGame.pHome },
+        { winner:sibGame.awayTeam, loser:sibGame.homeTeam, condProb:1 - sibGame.pHome },
+      ].filter(c=> c.condProb > 1e-9).map(c=>{
+        const forced = Object.assign({}, baseForced, forcedFor([c]));
+        return Object.assign(c, { node:winLeaf(forced, prob * c.condProb, prefix) });
+      }).sort((a,b)=> b.condProb - a.condProb);
+      if(kids.length === 1) return kids[0].node;
+      return { type:'split', prob, game:sibGame, own:false, children:kids };
+    };
+
+    let root;
+    if(own && !own.locked){
+      const pWin = String(own.homeTeam.id) === id ? own.pHome : 1 - own.pHome;
+      const other = String(own.homeTeam.id) === id ? own.awayTeam : own.homeTeam;
+      const children = [
+        { winner:team, loser:other, condProb:pWin,
+          node:expandSibling(forcedFor([{ winner:team, loser:other }]), pWin) },
+        { winner:other, loser:team, condProb:1 - pWin,
+          node:Object.assign(out(isFinal ? 'Finishes as runner-up' : 'Eliminated from title contention'), { prob:1 - pWin }) },
+      ].filter(c=> c.condProb > 1e-9).sort((a,b)=> b.condProb - a.condProb);
+      root = children.length === 1 ? children[0].node : { type:'split', prob:1, game:own, own:true, children };
+    } else if(own){
+      const won = String(own.homeTeam.id) === id ? own.homeActual > own.awayActual : own.awayActual > own.homeActual;
+      root = won ? expandSibling({}, 1) : out(isFinal ? 'Finishes as runner-up' : 'Eliminated from title contention');
+    } else {
+      root = expandSibling({}, 1);
+    }
+    return { mode:'playoffs', week:w, team, seed, titleOdds, isFinal, root, decisive:countSplits(root) };
+  });
+}
+
+/* ============================================================
+   PUBLIC API
+============================================================ */
+function forWeek(week){
+  const w = Math.max(1, parseInt(week, 10) || 1);
+  const pic = FSNIntel.playoffPicture(w);
+  if(!pic) return null;
+  return pic.inPlayoffs ? playoffs(w) : regular(w);
+}
+
+function treeFor(week, teamId, keyMode){
+  const w = Math.max(1, parseInt(week, 10) || 1);
+  const model = forWeek(w);
+  if(!model) return null;
+  return model.mode === 'playoffs' ? playoffTree(w, teamId) : (model.mode === 'regular' ? regularTree(w, teamId, keyMode) : null);
+}
+
+/* The franchise with the most still undecided — the default focus for a
+   reader who has not picked a team. */
+function mostAtStake(week){
+  const model = forWeek(week);
+  if(!model) return null;
+  if(model.mode === 'regular'){
+    const best = model.teams.slice().sort((a,b)=> (b.entropy - a.entropy) || (a.seedNow - b.seedNow))[0];
+    return best ? best.team : null;
+  }
+  if(model.mode === 'playoffs'){
+    const own = model.games[0];
+    return own ? own.homeTeam : null;
+  }
+  return null;
+}
+
+return { forWeek, treeFor, mostAtStake, bracketOrder };
+})();
+</script>
+
+<script>
+/* ============================================================================
    FANTASY SPORTS NETWORK — MOBILE UI LAYER
 ============================================================================ */
 (function(){
@@ -27903,10 +28795,309 @@ document.addEventListener('keydown', (e)=>{
 
 
 /* ============================================================
+   OUTCOME TREE — the "what has to happen" panel on the Matchups screen.
+   All of the math lives in window.FSNOutcomes (its own block). This is
+   paint only: pick the franchise, ask the engine for its tree, render it.
+   A failure here degrades to an honest note in this panel and never takes
+   the matchup board below it down (renderMatchups runs it through safeRun).
+============================================================ */
+const OT_TONE = { gold:'var(--gold)', cyan:'var(--cyan)', red:'var(--red)', dim:'var(--dim)' };
+const OT_AUTO_REFRESH_MS = 180000;
+let otLastAutoRefresh = 0;
+
+function otPct(p){
+  const v = Number(p) || 0;
+  if(v >= 0.995 && v < 1) return '>99%';
+  if(v > 0 && v < 0.005) return '<1%';
+  return Math.round(v * 100) + '%';
+}
+
+function otTeamLabel(t){
+  return t ? (t.name || t.abbrev || ('Team ' + t.id)) : '';
+}
+
+function otGameState(m){
+  if(m.state === 'final') return '<span class="ot-state final">FINAL</span>';
+  if(m.state === 'live') return '<span class="ot-state live"><span class="live-dot"></span>LIVE</span>';
+  return '<span class="ot-state pre">PREGAME</span>';
+}
+
+function otGameLine(m){
+  const left = (m.homeRemaining != null || m.awayRemaining != null) && m.state === 'live'
+    ? ` · ${Number(m.awayRemaining || 0) + Number(m.homeRemaining || 0)} starters left` : '';
+  const proj = m.state !== 'final' && m.awayProjected != null && m.homeProjected != null
+    ? `<span class="ot-proj">proj ${n1(m.awayProjected)}–${n1(m.homeProjected)}${left}</span>` : '';
+  return `<span class="ot-score">${esc(m.awayTeam.abbrev)} <b>${n1(m.awayActual)}</b> – <b>${n1(m.homeActual)}</b> ${esc(m.homeTeam.abbrev)}</span>
+    ${otGameState(m)} ${proj}`;
+}
+
+function otLeafHtml(leaf){
+  const tone = OT_TONE[leaf.tone] || OT_TONE.dim;
+  const meta = [];
+  /* Sub-1% slivers come from near-decided games; they are real but they are
+     noise in a one-line summary, so the leading entry always shows and the
+     rest only from 1% up. */
+  const keep = (list)=> (list || []).filter((x, i)=> i === 0 || x.p >= 0.01);
+  const seedsShown = keep((leaf.seeds || []).slice().sort((a,b)=> b.p - a.p));
+  const oppsShown = keep(leaf.opponents);
+  if(seedsShown.length){
+    meta.push(seedsShown.length === 1
+      ? `Seed #${seedsShown[0].seed}`
+      : 'Seed ' + seedsShown.slice(0, 3)
+          .map(s=> `#${s.seed} ${otPct(s.p)}`).join(' · '));
+  }
+  if(oppsShown.length){
+    const lead = leaf.titleOdds != null ? 'Next opponent' : 'Round 1 vs';
+    meta.push(lead + ' ' + oppsShown.slice(0, 3).map(o=>
+      esc(otTeamLabel(o.team)) + (oppsShown.length > 1 ? ' ' + otPct(o.p) : '')).join(' / '));
+  }
+  if(leaf.titleOdds != null) meta.push(`Title odds ${otPct(leaf.titleOdds)}`);
+  const tight = leaf.tight
+    ? `<span class="ot-tight" title="This seed is decided on points for by less than 15 — the last few live points can flip it.">TIGHT ON POINTS</span>` : '';
+  return `<div class="ot-leaf" style="--ot-tone:${tone}">
+    <div class="ot-leaf-head">${esc(leaf.head)} ${tight}</div>
+    ${meta.length ? `<div class="ot-leaf-meta">${meta.join(' · ')}</div>` : ''}
+    <div class="ot-leaf-path">Chance of this path ${otPct(leaf.prob)}</div>
+  </div>`;
+}
+
+function otNodeHtml(node, depth, mine){
+  if(!node) return '';
+  if(node.type !== 'split') return otLeafHtml(node);
+  const g = node.game;
+  /* Long-shot branches start folded so the likely paths read first. */
+  return `<div class="ot-split">
+    <div class="ot-q"><span class="ot-q-tag ${node.own ? 'own' : ''}">${node.own ? (mine ? 'YOUR GAME' : 'THEIR GAME') : 'WATCH'}</span>${otGameLine(g)}</div>
+    ${node.children.map(c=> `<details class="ot-branch" ${depth < 4 && c.condProb >= 0.02 ? 'open' : ''}>
+      <summary><span class="ot-if">IF</span><span class="ot-who"><b>${esc(otTeamLabel(c.winner))}</b> beats ${esc(otTeamLabel(c.loser))}</span><span class="ot-p">${otPct(c.condProb)}</span></summary>
+      <div class="ot-kids">${otNodeHtml(c.node, depth + 1, mine)}</div>
+    </details>`).join('')}
+  </div>`;
+}
+
+function otSeedBar(summary){
+  const dist = summary.seedDist || {};
+  const seeds = Object.keys(dist).map(Number).sort((a,b)=> a-b);
+  return `<div class="ot-seedbar" role="img" aria-label="Seed odds">${seeds.map(s=>{
+    const p = dist[s];
+    return `<div class="ot-seedcell" style="flex:${Math.max(0.04, p)}" title="#${s}: ${otPct(p)}"><span>#${s}</span><em>${otPct(p)}</em></div>`;
+  }).join('')}</div>`;
+}
+
+function otFocusId(model, week){
+  const teams = LeagueData.getTeams();
+  const ok = (id)=> id && teams.some(t=> String(t.id) === String(id)) &&
+    (model.mode !== 'playoffs' || (model.seedOf && model.seedOf[String(id)]));
+  if(ok(ui.outcomeFocus)) return String(ui.outcomeFocus);
+  const mine = activeTeamId();
+  if(ok(mine)) return String(mine);
+  const t = FSNOutcomes.mostAtStake(week);
+  if(t && ok(t.id)) return String(t.id);
+  const first = model.mode === 'playoffs' ? Object.keys(model.seedOf || {})[0] : (teams[0] && teams[0].id);
+  return first != null ? String(first) : '';
+}
+
+function otTeamChips(model, focusId){
+  let list;
+  if(model.mode === 'playoffs'){
+    list = Object.keys(model.seedOf).map(id=> ({ team:model.teamById[id], seed:model.seedOf[id] }))
+      .sort((a,b)=> a.seed - b.seed);
+  } else {
+    list = model.teams.slice().sort((a,b)=> a.seedNow - b.seedNow).map(t=> ({ team:t.team, seed:t.seedNow }));
+  }
+  const mine = String(activeTeamId() || '');
+  return `<div class="ot-chips" role="tablist" aria-label="Choose a team">${list.map(x=>{
+    const id = String(x.team.id);
+    return `<button type="button" class="ot-chip" data-ot-team="${esc(id)}" data-active="${id === focusId}" aria-selected="${id === focusId}">
+      <span class="ot-chip-seed">${x.seed}</span>${esc(x.team.abbrev || otTeamLabel(x.team))}${id === mine ? ' ★' : ''}</button>`;
+  }).join('')}</div>`;
+}
+
+function otLeagueTable(model){
+  if(model.mode === 'playoffs'){
+    if(!model.title) return '';
+    const rows = Object.keys(model.title).map(id=> ({ team:model.teamById[id], seed:model.seedOf[id], p:model.title[id] }))
+      .filter(r=> r.team && r.p > 1e-9).sort((a,b)=> (b.p - a.p) || (a.seed - b.seed));
+    return `<div class="ot-table">
+      <div class="ot-table-head"><span>Title odds, live</span><span>Champ</span></div>
+      ${rows.map(r=> `<div class="ot-row"><span class="ot-row-team"><span class="ot-chip-seed">${r.seed}</span>${esc(otTeamLabel(r.team))}</span>
+        <span class="ot-row-bar"><i style="width:${Math.round(r.p * 100)}%"></i></span><span class="ot-row-p">${otPct(r.p)}</span></div>`).join('')}
+    </div>`;
+  }
+  const rows = model.teams.slice().sort((a,b)=> (b.pPlayoffs - a.pPlayoffs) || (b.pBye - a.pBye) || (a.seedNow - b.seedNow));
+  const byeCol = model.byeCount > 0;
+  return `<div class="ot-table">
+    <div class="ot-table-head"><span>${model.finalWeek ? 'Final seeding odds' : 'Odds after Week ' + model.week}</span><span>${model.finalWeek ? (byeCol ? 'Bye · ' : '') + 'Playoffs' : (byeCol ? 'Clinch bye · ' : '') + 'Clinch'}</span></div>
+    ${rows.map(r=>{
+      const range = r.seedLo === r.seedHi ? `#${r.seedLo}` : `#${r.seedLo}–${r.seedHi}`;
+      return `<div class="ot-row"><span class="ot-row-team"><span class="ot-chip-seed">${r.seedNow}</span>${esc(otTeamLabel(r.team))}<small>${esc(r.record)} · ${range}</small></span>
+        <span class="ot-row-bar"><i style="width:${Math.round(r.pPlayoffs * 100)}%"></i></span>
+        <span class="ot-row-p">${byeCol ? `<small>${otPct(r.pBye)}</small> ` : ''}${otPct(r.pPlayoffs)}</span></div>`;
+    }).join('')}
+  </div>`;
+}
+
+function otSwingHtml(model){
+  if(model.mode !== 'regular' || !model.leverage || !model.leverage.length) return '';
+  const top = model.leverage[0];
+  if(!(top.swing > 0.01)) return '';
+  const g = top.game;
+  const movers = top.movers.slice(0, 3).map(mv=>
+    `<li><b>${esc(otTeamLabel(mv.team))}</b> ${otPct(mv.ifHome)} if ${esc(g.homeTeam.abbrev)} wins · ${otPct(mv.ifAway)} if ${esc(g.awayTeam.abbrev)} wins</li>`).join('');
+  return `<div class="ot-swing">
+    <div class="ot-swing-kicker">BIGGEST SWING GAME</div>
+    <div class="ot-swing-game">${esc(otTeamLabel(g.awayTeam))} at ${esc(otTeamLabel(g.homeTeam))}</div>
+    <div class="ot-q">${otGameLine(g)}</div>
+    <ul>${movers}</ul>
+  </div>`;
+}
+
+function renderOutcomeTree(week){
+  const host = $('outcomeTreePanel');
+  if(!host) return;
+  if(!LeagueData.hasLive()){ host.innerHTML = ''; return; }
+
+  let model = null;
+  try{
+    model = FSNOutcomes.forWeek(week);
+  }catch(err){
+    console.error('[FSNOutcomes] outcome model failed for week ' + week, err);
+    host.innerHTML = `<div class="card ot-card"><div class="kicker text-[var(--gold)]">Outcome Tree</div>
+      <p class="ot-note">The outcome tree could not be built for Week ${esc(week)}. The scoreboard below is unaffected.</p></div>`;
+    return;
+  }
+  /* A week with nothing left to decide has no tree: the board below is the answer. */
+  if(!model || !model.games || (!model.games.length && model.mode !== 'unsupported')){ host.innerHTML = ''; return; }
+  if(model.mode === 'unsupported'){
+    host.innerHTML = `<div class="card ot-card"><div class="kicker text-[var(--gold)]">Outcome Tree · Week ${esc(week)}</div>
+      <p class="ot-note">${esc(model.openGames)} games are still open — too many branches to enumerate exactly. The tree returns as games go final.</p></div>`;
+    return;
+  }
+
+  const focusId = otFocusId(model, week);
+  const keyMode = ui.outcomeKeyMode === 'seed' ? 'seed' : 'tier';
+  let tree = null;
+  try{
+    tree = focusId ? FSNOutcomes.treeFor(week, focusId, keyMode) : null;
+  }catch(err){
+    console.error('[FSNOutcomes] tree failed for team ' + focusId + ', week ' + week, err);
+    tree = null;
+  }
+
+  const all = model.mode === 'regular' ? model.games.concat(model.lockedGames || []) : model.games;
+  const live = all.filter(m=> m.state === 'live').length;
+  const pre = all.filter(m=> m.state === 'pre').length;
+  const done = all.filter(m=> m.state === 'final').length;
+  const stateBits = [live ? `${live} live` : '', pre ? `${pre} to kick off` : '', done ? `${done} final` : ''].filter(Boolean).join(' · ');
+  const branches = model.mode === 'regular' ? `${model.scenarioCount} scenario${model.scenarioCount === 1 ? '' : 's'}` : `${model.games.length} bracket game${model.games.length === 1 ? '' : 's'}`;
+
+  const title = model.mode === 'playoffs' ? 'Championship paths'
+    : (model.finalWeek ? 'Final-week seeding paths' : 'Playoff race paths');
+  const team = tree && tree.team;
+
+  let summary = '';
+  if(tree && model.mode === 'regular' && tree.summary){
+    const s = tree.summary;
+    summary = `<div class="ot-summary">
+      <div class="ot-stat"><span>${model.finalWeek ? 'Playoffs' : 'Clinch now'}</span><b style="color:var(--cyan)">${otPct(s.pPlayoffs)}</b></div>
+      ${model.byeCount > 0 ? `<div class="ot-stat"><span>${model.finalWeek ? 'Bye' : 'Clinch bye'}</span><b style="color:var(--gold)">${otPct(s.pBye)}</b></div>` : ''}
+      ${model.finalWeek ? '' : `<div class="ot-stat"><span>Eliminated</span><b style="color:var(--red)">${otPct(s.tierDist.eliminated || 0)}</b></div>`}
+      <div class="ot-stat"><span>Seed now</span><b>#${s.seedNow}</b></div>
+      <div class="ot-stat"><span>Decided by</span><b>${tree.decisive} game${tree.decisive === 1 ? '' : 's'}</b></div>
+    </div>${otSeedBar(s)}`;
+  } else if(tree && model.mode === 'playoffs'){
+    summary = `<div class="ot-summary">
+      <div class="ot-stat"><span>Seed</span><b>#${tree.seed || '—'}</b></div>
+      <div class="ot-stat"><span>Title odds</span><b style="color:var(--gold)">${tree.titleOdds != null ? otPct(tree.titleOdds) : '—'}</b></div>
+      <div class="ot-stat"><span>Decided by</span><b>${tree.decisive || 0} game${tree.decisive === 1 ? '' : 's'}</b></div>
+    </div>`;
+  }
+
+  const body = tree && tree.root
+    ? `<div class="ot-tree">${otNodeHtml(tree.root, 0, String(activeTeamId() || '') === focusId)}</div>`
+    : `<p class="ot-note">No open game changes where this team finishes — its result is already set.</p>`;
+
+  const modeToggle = model.mode === 'regular'
+    ? `<div class="ot-mode" role="tablist" aria-label="Tree detail">
+        <button type="button" data-ot-mode="tier" data-active="${keyMode === 'tier'}">In / out</button>
+        <button type="button" data-ot-mode="seed" data-active="${keyMode === 'seed'}">Exact seed</button>
+      </div>` : '';
+
+  const footnote = model.mode === 'playoffs'
+    ? (model.fixedBracket
+      ? 'Live games are priced from each side’s live projection and the starters still to play; later rounds use the season model. Fixed bracket, no reseeding.'
+      : 'This bracket does not follow a fixed seed order, so title odds are withheld; the live game odds still apply.')
+    : 'Live games are priced from each side’s live projection and the starters still to play. Points-for tiebreaks use projected finals, so a seed marked TIGHT can flip on the last few points.';
+
+  host.innerHTML = `<div class="card ot-card">
+    <div class="ot-head">
+      <div class="min-w-0">
+        <div class="kicker text-[var(--gold)]">Outcome Tree · Week ${esc(model.week)}</div>
+        <div class="ot-title">${esc(title)}</div>
+        <div class="ot-sub">${esc(stateBits)}${stateBits ? ' · ' : ''}${esc(branches)}</div>
+      </div>
+      <button type="button" class="ot-refresh" data-ot-refresh="1" ${ui.otRefreshing ? 'disabled' : ''}>${ui.otRefreshing ? 'Refreshing…' : '↻ Live'}</button>
+    </div>
+    ${otTeamChips(model, focusId)}
+    ${team ? `<div class="ot-focus">${esc(otTeamLabel(team))}${team.owner ? ` <small>${esc(team.owner)}</small>` : ''}</div>` : ''}
+    ${summary}
+    ${modeToggle}
+    ${body}
+    ${otSwingHtml(model)}
+    <details class="ot-league"><summary>Whole league</summary>${otLeagueTable(model)}</details>
+    <p class="ot-foot">${esc(footnote)}</p>
+  </div>`;
+
+  /* Keep a live slate moving without a manual pull, but only while someone is
+     looking at it. */
+  if(live > 0 && ui.screen === 'matchups' && !ui.otRefreshing &&
+     document.visibilityState === 'visible' && Date.now() - otLastAutoRefresh > OT_AUTO_REFRESH_MS){
+    if(otLastAutoRefresh === 0){ otLastAutoRefresh = Date.now(); }
+    else { otLastAutoRefresh = Date.now(); setTimeout(()=> refreshOutcomeLive(), 0); }
+  }
+}
+
+async function refreshOutcomeLive(){
+  if(ui.otRefreshing) return;
+  ui.otRefreshing = true;
+  otLastAutoRefresh = Date.now();
+  safeRun('outcomeTree', ()=> renderOutcomeTree(effectiveWeek()));
+  try{
+    await fetchLeagueData({ silent:true, navigate:false });
+  }catch(err){
+    console.error('[FSNOutcomes] live refresh failed for the outcome tree', err);
+    toast('Live refresh failed — showing the last scores');
+  }finally{
+    ui.otRefreshing = false;
+    renderAll();
+  }
+}
+
+document.addEventListener('click', (e)=>{
+  const panel = e.target.closest('#outcomeTreePanel');
+  if(!panel) return;
+  const teamBtn = e.target.closest('[data-ot-team]');
+  if(teamBtn){
+    ui.outcomeFocus = teamBtn.getAttribute('data-ot-team');
+    safeRun('outcomeTree', ()=> renderOutcomeTree(effectiveWeek()));
+    return;
+  }
+  const modeBtn = e.target.closest('[data-ot-mode]');
+  if(modeBtn){
+    ui.outcomeKeyMode = modeBtn.getAttribute('data-ot-mode') === 'seed' ? 'seed' : 'tier';
+    safeRun('outcomeTree', ()=> renderOutcomeTree(effectiveWeek()));
+    return;
+  }
+  if(e.target.closest('[data-ot-refresh]')) refreshOutcomeLive();
+});
+
+
+/* ============================================================
    MATCHUPS
 ============================================================ */
 function renderMatchups(){
   const week = effectiveWeek();
+  safeRun('outcomeTree', ()=> renderOutcomeTree(week));
   if(!LeagueData.hasLive()){
     $('matchupList').innerHTML = seasonUnavailableEmptyState() || noActiveLeagueEmptyState() ||
       emptyState('NO SIGNAL', 'Fetch an ESPN league to see this week’s head-to-head board.', 'setup');
