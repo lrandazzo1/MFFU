@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-16T06:19:04.175Z",
-  "count": 64,
+  "generatedAt": "2026-12-17T23:54:25.168Z",
+  "count": 65,
   "posts": [
+    {
+      "title": "Thursday Night Kickoff Preview: Week 15 Slate",
+      "slug": "2026-12-17-thursday-night-kickoff-preview-week-15-slate",
+      "publishDate": "2026-12-17",
+      "category": "Matchup Preview",
+      "excerpt": "Week 15 opens Thursday night. The games that have not been played yet, the players the platform is claiming ahead of them, and the designations worth checking before your lineup locks.",
+      "author": "FSN Desk",
+      "entityCount": 5,
+      "tracked_players": [
+        {
+          "name": "Josh Williams",
+          "position": "RB",
+          "sleeperPlayerId": "12787"
+        },
+        {
+          "name": "Sean Tucker",
+          "position": "RB",
+          "sleeperPlayerId": "9506"
+        },
+        {
+          "name": "Cade Otton",
+          "position": "TE",
+          "sleeperPlayerId": "8111"
+        },
+        {
+          "name": "Washington Commanders",
+          "position": "DEF",
+          "sleeperPlayerId": "WAS"
+        },
+        {
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "sleeperPlayerId": "7694"
+        }
+      ]
+    },
     {
       "title": "Week 14 trending adds: where the waiver money is going",
       "slug": "2026-12-16-week-14-trending-adds-where-the-waiver-money-is-going",
