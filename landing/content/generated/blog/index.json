@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-18T18:24:17.034Z",
-  "count": 66,
+  "generatedAt": "2026-12-20T18:51:29.658Z",
+  "count": 67,
   "posts": [
+    {
+      "title": "Week 15 trending adds: where the waiver money is going",
+      "slug": "2026-12-20-week-15-trending-adds-where-the-waiver-money-is-going",
+      "publishDate": "2026-12-20",
+      "category": "Waiver Wire",
+      "excerpt": "Sleeper's platform-wide add counts for week 15. Raheim Sanders, Tommy Tremble and Emanuel Wilson are the most claimed players of the last 24 hours, and the gap between the top of the board and the bottom is the part worth acting on.",
+      "author": "FSN Desk",
+      "entityCount": 5,
+      "tracked_players": [
+        {
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "sleeperPlayerId": "12472"
+        },
+        {
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "sleeperPlayerId": "7694"
+        },
+        {
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "sleeperPlayerId": "11435"
+        },
+        {
+          "name": "Jason Sanders",
+          "position": "K",
+          "sleeperPlayerId": "5119"
+        },
+        {
+          "name": "Brandon McManus",
+          "position": "K",
+          "sleeperPlayerId": "1433"
+        }
+      ]
+    },
     {
       "title": "Friday Morning Recap & Weekend Preview: Week 15",
       "slug": "2026-12-18-friday-morning-recap-weekend-preview-week-15",
