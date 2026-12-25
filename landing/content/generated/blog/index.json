@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-25T00:48:49.371Z",
-  "count": 70,
+  "generatedAt": "2026-12-25T19:28:15.601Z",
+  "count": 71,
   "posts": [
+    {
+      "title": "Friday Morning Recap & Weekend Preview: Week 16",
+      "slug": "2026-12-25-friday-morning-recap-weekend-preview-week-16",
+      "publishDate": "2026-12-25",
+      "category": "Analysis",
+      "excerpt": "Thursday night is final and the weekend is not. The Thursday result, the games still to come, and the add counts that moved in the twenty four hours between them.",
+      "author": "FSN Desk",
+      "entityCount": 5,
+      "tracked_players": [
+        {
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "sleeperPlayerId": "11435"
+        },
+        {
+          "name": "New Orleans Saints",
+          "position": "DEF",
+          "sleeperPlayerId": "NO"
+        },
+        {
+          "name": "Brian Robinson Jr.",
+          "position": "RB",
+          "sleeperPlayerId": "8154"
+        },
+        {
+          "name": "Gunnar Helm",
+          "position": "TE",
+          "sleeperPlayerId": "12502"
+        },
+        {
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "sleeperPlayerId": "13269"
+        }
+      ]
+    },
     {
       "title": "Thursday Night Kickoff Preview: Week 16 Slate",
       "slug": "2026-12-24-thursday-night-kickoff-preview-week-16-slate",
