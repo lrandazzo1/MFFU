@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-29T20:36:39.297Z",
-  "count": 74,
+  "generatedAt": "2027-01-01T01:40:31.204Z",
+  "count": 75,
   "posts": [
+    {
+      "title": "Thursday Night Kickoff Preview: Week 17 Slate",
+      "slug": "2026-12-31-thursday-night-kickoff-preview-week-17-slate",
+      "publishDate": "2026-12-31",
+      "category": "Matchup Preview",
+      "excerpt": "Week 17 opens Thursday night. The games that have not been played yet, the players the platform is claiming ahead of them, and the designations worth checking before your lineup locks.",
+      "author": "FSN Desk",
+      "entityCount": 5,
+      "tracked_players": [
+        {
+          "name": "Kaelon Black",
+          "position": "RB",
+          "sleeperPlayerId": "13414"
+        },
+        {
+          "name": "Savion Williams",
+          "position": "WR",
+          "sleeperPlayerId": "12482"
+        },
+        {
+          "name": "Cleveland Browns",
+          "position": "DEF",
+          "sleeperPlayerId": "CLE"
+        },
+        {
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "sleeperPlayerId": "11562"
+        },
+        {
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "sleeperPlayerId": "12718"
+        }
+      ]
+    },
     {
       "title": "Tuesday Morning Final Recap: Week 16 Winners & Losers",
       "slug": "2026-12-29-tuesday-morning-final-recap-week-16-winners-losers",
