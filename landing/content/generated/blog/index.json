@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2027-01-01T01:40:31.204Z",
-  "count": 75,
+  "generatedAt": "2027-01-01T21:01:09.694Z",
+  "count": 76,
   "posts": [
+    {
+      "title": "Friday Morning Recap & Weekend Preview: Week 17",
+      "slug": "2027-01-01-friday-morning-recap-weekend-preview-week-17",
+      "publishDate": "2027-01-01",
+      "category": "Analysis",
+      "excerpt": "Thursday night is final and the weekend is not. The Thursday result, the games still to come, and the add counts that moved in the twenty four hours between them.",
+      "author": "FSN Desk",
+      "entityCount": 5,
+      "tracked_players": [
+        {
+          "name": "Kaelon Black",
+          "position": "RB",
+          "sleeperPlayerId": "13414"
+        },
+        {
+          "name": "Sione Vaki",
+          "position": "RB",
+          "sleeperPlayerId": "11729"
+        },
+        {
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "sleeperPlayerId": "8205"
+        },
+        {
+          "name": "Savion Williams",
+          "position": "WR",
+          "sleeperPlayerId": "12482"
+        },
+        {
+          "name": "Ryan Flournoy",
+          "position": "WR",
+          "sleeperPlayerId": "11783"
+        }
+      ]
+    },
     {
       "title": "Thursday Night Kickoff Preview: Week 17 Slate",
       "slug": "2026-12-31-thursday-night-kickoff-preview-week-17-slate",
